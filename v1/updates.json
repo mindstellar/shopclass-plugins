@@ -219,7 +219,7 @@
     ],
     "digital-goods": [
         {
-            "downloads": 7,
+            "downloads": 8,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "3abcd95ed6d2995428c478165c01d743631115954ecced8b8a453abbe30820c9",
@@ -905,7 +905,7 @@
     ],
     "sample-forms": [
         {
-            "downloads": 89,
+            "downloads": 90,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "9b8102389b333b6e917e4399af680d08105bdd21b81c849a84b3358f85e034f1",
@@ -927,7 +927,7 @@
     ],
     "sample-widgets": [
         {
-            "downloads": 80,
+            "downloads": 81,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "0d202db10bc7301cb4f6b4dd787f0ace3749fd465b4859b6cc6570954321d94d",
@@ -1063,7 +1063,7 @@
     ],
     "stripe": [
         {
-            "downloads": 10,
+            "downloads": 11,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "7121a449b29fe5e399cd8857a16e0cd0d7d3d3355f0e9ea733918c3d1f3ade82",
@@ -1301,7 +1301,7 @@
     ],
     "translator": [
         {
-            "downloads": 11,
+            "downloads": 12,
             "requires": "7.0.6",
             "requires_php": "8.0",
             "sha256": "41027a16b76e867afbdf367f2f31d19df87a127227a79da8df0075080095e7ad",
