@@ -905,7 +905,7 @@
     ],
     "sample-forms": [
         {
-            "downloads": 90,
+            "downloads": 91,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "9b8102389b333b6e917e4399af680d08105bdd21b81c849a84b3358f85e034f1",
@@ -927,7 +927,7 @@
     ],
     "sample-widgets": [
         {
-            "downloads": 81,
+            "downloads": 82,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "0d202db10bc7301cb4f6b4dd787f0ace3749fd465b4859b6cc6570954321d94d",
