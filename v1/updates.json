@@ -219,7 +219,7 @@
     ],
     "digital-goods": [
         {
-            "downloads": 10,
+            "downloads": 14,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "3abcd95ed6d2995428c478165c01d743631115954ecced8b8a453abbe30820c9",
@@ -531,7 +531,7 @@
     ],
     "nginx-cache": [
         {
-            "downloads": 8,
+            "downloads": 9,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "8e71f55c92554ac92ff8eb808cef5eb8efbdc83cb0249fb8a6ac77d4e1aafcd6",
@@ -695,7 +695,7 @@
     ],
     "promotions": [
         {
-            "downloads": 8,
+            "downloads": 12,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "a9abe5fb456e899584edff5d1042d0717d425059b5ca78cef4e11798f52a38d6",
@@ -959,7 +959,7 @@
     ],
     "shipping": [
         {
-            "downloads": 10,
+            "downloads": 14,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "81cc73273ab1d69ddbc60255bef6ec101e99cc41a911f213b450540a0bf43fc3",
@@ -1031,7 +1031,7 @@
     ],
     "shop-emails": [
         {
-            "downloads": 10,
+            "downloads": 14,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "5d34f3d15f165e05cfbe26e760f3012d6b153aa6b462a92ccad48b5b3bccacc0",
@@ -1145,7 +1145,7 @@
     ],
     "tax": [
         {
-            "downloads": 9,
+            "downloads": 13,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "46aee64a8c8cb8eaf010f5b14e6cdd618fd23135fe44277be14c79940bed8cf4",
