@@ -70,6 +70,10 @@ done
 
 API="https://api.github.com/repos/${CORE_REPO}"
 CURL=(curl -fsSL --retry 3 --retry-delay 2)
+# Signed in, GitHub allows 1,000 API calls an hour; signed out, 60 shared with every job on the runner address.
+if [ -n "${GITHUB_TOKEN:-}" ]; then
+  CURL+=(-H "Authorization: Bearer ${GITHUB_TOKEN}")
+fi
 
 # --core-repo normally means "owner/name" on GitHub. It may also be a local
 # path or an arbitrary git URL, purely so this script can be exercised
