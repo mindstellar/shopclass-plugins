@@ -5,7 +5,7 @@
             "admin-tools",
             "content-widgets"
         ],
-        "downloads": 207,
+        "downloads": 208,
         "icon": "assets/age-warning/assets/icon.svg",
         "modes": [
             "classifieds"
@@ -246,7 +246,7 @@
         "categories": [
             "search"
         ],
-        "downloads": 30,
+        "downloads": 31,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-map-search/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -300,7 +300,7 @@
         "categories": [
             "payments"
         ],
-        "downloads": 107,
+        "downloads": 108,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-paypal/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -379,7 +379,7 @@
         "categories": [
             "payments"
         ],
-        "downloads": 84,
+        "downloads": 85,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-razorpay/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -434,7 +434,7 @@
             "admin-tools",
             "anti-spam"
         ],
-        "downloads": 224,
+        "downloads": 225,
         "icon": "assets/required-registration-fields/assets/icon.svg",
         "modes": [
             "classifieds"
@@ -460,7 +460,7 @@
             "anti-spam",
             "content-widgets"
         ],
-        "downloads": 244,
+        "downloads": 245,
         "icon": "assets/sample-forms/assets/icon.svg",
         "modes": [
             "classifieds"
@@ -485,7 +485,7 @@
         "categories": [
             "content-widgets"
         ],
-        "downloads": 325,
+        "downloads": 326,
         "icon": "assets/sample-widgets/assets/icon.svg",
         "modes": [
             "classifieds"
@@ -564,7 +564,7 @@
         "categories": [
             "payments"
         ],
-        "downloads": 255,
+        "downloads": 256,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-stripe/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -674,7 +674,7 @@
             "admin-tools",
             "localisation"
         ],
-        "downloads": 63,
+        "downloads": 64,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-translator/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -693,7 +693,7 @@
             "translation"
         ],
         "tested_max": "7.1",
-        "updated_at": "2026-11-19T12:02:01Z",
-        "version": "0.1.2"
+        "updated_at": "2026-12-05T04:07:24Z",
+        "version": "0.1.3"
     }
 ]
