@@ -30,7 +30,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 60,
+        "downloads": 61,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-analytics/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -112,7 +112,7 @@
             "listings-moderation",
             "storage-media"
         ],
-        "downloads": 426,
+        "downloads": 427,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-digital-goods/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -326,7 +326,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 76,
+        "downloads": 77,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-promotions/main/assets/icon.svg",
         "modes": [
             "shop"
@@ -510,7 +510,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 91,
+        "downloads": 92,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-shipping/main/assets/icon.svg",
         "modes": [
             "shop"
@@ -537,7 +537,7 @@
         "categories": [
             "notifications"
         ],
-        "downloads": 68,
+        "downloads": 69,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-shop-emails/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -591,7 +591,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 92,
+        "downloads": 93,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-tax/main/assets/icon.svg",
         "modes": [
             "shop"
@@ -647,7 +647,7 @@
         "categories": [
             "content-widgets"
         ],
-        "downloads": 15,
+        "downloads": 16,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-timetable/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -674,7 +674,7 @@
             "admin-tools",
             "localisation"
         ],
-        "downloads": 64,
+        "downloads": 67,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-translator/main/assets/icon.svg",
         "modes": [
             "classifieds",
