@@ -737,7 +737,7 @@
     ],
     "qr-code": [
         {
-            "downloads": 92,
+            "downloads": 93,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "51d7530e797b5e8e5c039c0f3d27a8f6e9472b5dc2928c2d962cd37afb487e00",
@@ -1301,7 +1301,7 @@
     ],
     "translator": [
         {
-            "downloads": 4,
+            "downloads": 6,
             "requires": "7.0.6",
             "requires_php": "8.0",
             "sha256": "89a0c214b6fb1c3c24e4a05fd1d4ed877edb099421516061f0983543665b5eef",

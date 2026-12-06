@@ -353,7 +353,7 @@
             "content-widgets",
             "integrations"
         ],
-        "downloads": 225,
+        "downloads": 226,
         "icon": "assets/qr-code/assets/icon.svg",
         "modes": [
             "classifieds"
@@ -674,7 +674,7 @@
             "admin-tools",
             "localisation"
         ],
-        "downloads": 67,
+        "downloads": 69,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-translator/main/assets/icon.svg",
         "modes": [
             "classifieds",
