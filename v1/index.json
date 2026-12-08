@@ -112,7 +112,7 @@
             "listings-moderation",
             "storage-media"
         ],
-        "downloads": 429,
+        "downloads": 430,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-digital-goods/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -353,7 +353,7 @@
             "content-widgets",
             "integrations"
         ],
-        "downloads": 227,
+        "downloads": 228,
         "icon": "assets/qr-code/assets/icon.svg",
         "modes": [
             "classifieds"
@@ -564,7 +564,7 @@
         "categories": [
             "payments"
         ],
-        "downloads": 256,
+        "downloads": 257,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-stripe/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -674,7 +674,7 @@
             "admin-tools",
             "localisation"
         ],
-        "downloads": 73,
+        "downloads": 76,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-translator/main/assets/icon.svg",
         "modes": [
             "classifieds",

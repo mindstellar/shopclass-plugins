@@ -219,7 +219,7 @@
     ],
     "digital-goods": [
         {
-            "downloads": 17,
+            "downloads": 18,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "3abcd95ed6d2995428c478165c01d743631115954ecced8b8a453abbe30820c9",
@@ -737,7 +737,7 @@
     ],
     "qr-code": [
         {
-            "downloads": 94,
+            "downloads": 95,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "51d7530e797b5e8e5c039c0f3d27a8f6e9472b5dc2928c2d962cd37afb487e00",
@@ -1063,7 +1063,7 @@
     ],
     "stripe": [
         {
-            "downloads": 12,
+            "downloads": 13,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "7121a449b29fe5e399cd8857a16e0cd0d7d3d3355f0e9ea733918c3d1f3ade82",
@@ -1301,7 +1301,7 @@
     ],
     "translator": [
         {
-            "downloads": 10,
+            "downloads": 13,
             "requires": "7.0.6",
             "requires_php": "8.0",
             "sha256": "89a0c214b6fb1c3c24e4a05fd1d4ed877edb099421516061f0983543665b5eef",
