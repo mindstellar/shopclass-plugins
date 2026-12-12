@@ -55,7 +55,7 @@
     ],
     "booking": [
         {
-            "downloads": 10,
+            "downloads": 11,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "e6a0fd06242a6bb124e19cab5d8c2bf5956dcb778380a1ffe62212cd5f4bda42",
@@ -97,7 +97,7 @@
     ],
     "cloudflare": [
         {
-            "downloads": 8,
+            "downloads": 9,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "a79928f80bbc4d9c05b5195f22ea78b740562eee7090f2732e32be353696b979",
@@ -219,7 +219,7 @@
     ],
     "digital-goods": [
         {
-            "downloads": 21,
+            "downloads": 22,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "3abcd95ed6d2995428c478165c01d743631115954ecced8b8a453abbe30820c9",
@@ -375,7 +375,7 @@
     ],
     "listing-import": [
         {
-            "downloads": 8,
+            "downloads": 9,
             "requires": "7.0",
             "requires_php": "8.0",
             "sha256": "17c2cab76fbf33106f7d2e87bfcc6a685a101a1d46577a68f6bfaf7452b884f9",
@@ -531,7 +531,7 @@
     ],
     "nginx-cache": [
         {
-            "downloads": 10,
+            "downloads": 11,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "8e71f55c92554ac92ff8eb808cef5eb8efbdc83cb0249fb8a6ac77d4e1aafcd6",
@@ -695,7 +695,7 @@
     ],
     "promotions": [
         {
-            "downloads": 18,
+            "downloads": 19,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "a9abe5fb456e899584edff5d1042d0717d425059b5ca78cef4e11798f52a38d6",
@@ -873,7 +873,7 @@
     ],
     "required-registration-fields": [
         {
-            "downloads": 15,
+            "downloads": 17,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "5078fe2824ffcd47b18c874cb7c8d8202d4dbc2ae020cae2d68fdb8c5e2a4f96",
@@ -905,7 +905,7 @@
     ],
     "sample-forms": [
         {
-            "downloads": 94,
+            "downloads": 95,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "9b8102389b333b6e917e4399af680d08105bdd21b81c849a84b3358f85e034f1",
@@ -927,7 +927,7 @@
     ],
     "sample-widgets": [
         {
-            "downloads": 83,
+            "downloads": 85,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "0d202db10bc7301cb4f6b4dd787f0ace3749fd465b4859b6cc6570954321d94d",
@@ -959,7 +959,7 @@
     ],
     "shipping": [
         {
-            "downloads": 20,
+            "downloads": 21,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "81cc73273ab1d69ddbc60255bef6ec101e99cc41a911f213b450540a0bf43fc3",
@@ -1031,7 +1031,7 @@
     ],
     "shop-emails": [
         {
-            "downloads": 21,
+            "downloads": 22,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "5d34f3d15f165e05cfbe26e760f3012d6b153aa6b462a92ccad48b5b3bccacc0",
@@ -1145,7 +1145,7 @@
     ],
     "tax": [
         {
-            "downloads": 19,
+            "downloads": 20,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "46aee64a8c8cb8eaf010f5b14e6cdd618fd23135fe44277be14c79940bed8cf4",
@@ -1301,7 +1301,17 @@
     ],
     "translator": [
         {
-            "downloads": 17,
+            "downloads": 2,
+            "requires": "7.0.6",
+            "requires_php": "8.0",
+            "sha256": "686151f3e45bae5a1fc945722533b5993ec4787b9f2a45713dea27c4c52b77f3",
+            "size": 75123,
+            "tested": "7.1",
+            "url": "https://github.com/mindstellar/shopclass-plugin-translator/releases/download/v0.1.4/translator_0.1.4.zip",
+            "version": "0.1.4"
+        },
+        {
+            "downloads": 19,
             "requires": "7.0.6",
             "requires_php": "8.0",
             "sha256": "89a0c214b6fb1c3c24e4a05fd1d4ed877edb099421516061f0983543665b5eef",
