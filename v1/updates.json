@@ -1279,7 +1279,7 @@
     ],
     "timetable": [
         {
-            "downloads": 1,
+            "downloads": 3,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "b29715f9ae97b2f3d495d282d4f6b6be774c1a46d6071540a686cda1d45b315c",
@@ -1311,7 +1311,7 @@
     ],
     "translator": [
         {
-            "downloads": 8,
+            "downloads": 9,
             "requires": "7.0.6",
             "requires_php": "8.0",
             "sha256": "686151f3e45bae5a1fc945722533b5993ec4787b9f2a45713dea27c4c52b77f3",
