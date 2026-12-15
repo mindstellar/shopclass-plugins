@@ -30,7 +30,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 64,
+        "downloads": 66,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-analytics/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -57,7 +57,7 @@
         "categories": [
             "content-widgets"
         ],
-        "downloads": 112,
+        "downloads": 113,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-booking/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -85,7 +85,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 882,
+        "downloads": 883,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-cloudflare/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -112,7 +112,7 @@
             "listings-moderation",
             "storage-media"
         ],
-        "downloads": 435,
+        "downloads": 436,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-digital-goods/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -165,7 +165,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 39,
+        "downloads": 40,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-google-geocoder/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -192,7 +192,7 @@
         "categories": [
             "admin-tools"
         ],
-        "downloads": 294,
+        "downloads": 295,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-listing-import/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -219,7 +219,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 124,
+        "downloads": 126,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-locationiq/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -246,7 +246,7 @@
         "categories": [
             "search"
         ],
-        "downloads": 33,
+        "downloads": 35,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-map-search/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -273,7 +273,7 @@
         "categories": [
             "admin-tools"
         ],
-        "downloads": 504,
+        "downloads": 505,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-nginx-cache/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -300,7 +300,7 @@
         "categories": [
             "payments"
         ],
-        "downloads": 110,
+        "downloads": 112,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-paypal/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -326,7 +326,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 84,
+        "downloads": 85,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-promotions/main/assets/icon.svg",
         "modes": [
             "shop"
@@ -434,7 +434,7 @@
             "admin-tools",
             "anti-spam"
         ],
-        "downloads": 234,
+        "downloads": 235,
         "icon": "assets/required-registration-fields/assets/icon.svg",
         "modes": [
             "classifieds"
@@ -485,7 +485,7 @@
         "categories": [
             "content-widgets"
         ],
-        "downloads": 328,
+        "downloads": 329,
         "icon": "assets/sample-widgets/assets/icon.svg",
         "modes": [
             "classifieds"
@@ -510,7 +510,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 99,
+        "downloads": 100,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-shipping/main/assets/icon.svg",
         "modes": [
             "shop"
@@ -537,7 +537,7 @@
         "categories": [
             "notifications"
         ],
-        "downloads": 77,
+        "downloads": 78,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-shop-emails/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -564,7 +564,7 @@
         "categories": [
             "payments"
         ],
-        "downloads": 260,
+        "downloads": 261,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-stripe/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -619,7 +619,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 24,
+        "downloads": 25,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-tax-gst/main/assets/icon.svg",
         "modes": [
             "shop"
@@ -647,7 +647,7 @@
         "categories": [
             "content-widgets"
         ],
-        "downloads": 22,
+        "downloads": 26,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-timetable/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -674,7 +674,7 @@
             "admin-tools",
             "localisation"
         ],
-        "downloads": 91,
+        "downloads": 94,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-translator/main/assets/icon.svg",
         "modes": [
             "classifieds",
