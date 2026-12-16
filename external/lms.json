@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/external.schema.json",
+  "slug": "lms",
+  "type": "plugin",
+  "source": {
+    "kind": "github-release",
+    "repo": "mindstellar/shopclass-plugin-lms"
+  },
+  "asset_pattern": "^lms_.*\\.zip$",
+  "categories": ["content-widgets", "payments"],
+  "tags": ["courses", "lms", "lessons", "quizzes", "certificates", "education"],
+  "short_description": "Sell courses from your shop: sections, lessons, quizzes, student progress and certificates; teachers can post their own courses.",
+  "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-lms/main/assets/icon.svg",
+  "license": "GPL-3.0-or-later",
+  "support": {
+    "issues": "https://github.com/mindstellar/shopclass-plugin-lms/issues",
+    "docs": "https://github.com/mindstellar/shopclass-plugin-lms#readme"
+  }
+}
