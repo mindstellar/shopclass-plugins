@@ -1,8 +1,8 @@
 {
     "core_version": "7.2.0.beta2",
-    "generated_at": "2026-12-16T18:05:09Z",
+    "generated_at": "2026-12-16T18:28:27Z",
     "package_count": 28,
-    "resolved_version_count": 140,
+    "resolved_version_count": 141,
     "schema_version": "1",
     "type": "plugin"
 }

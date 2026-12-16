@@ -229,7 +229,7 @@
     ],
     "digital-goods": [
         {
-            "downloads": 26,
+            "downloads": 27,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "3abcd95ed6d2995428c478165c01d743631115954ecced8b8a453abbe30820c9",
@@ -385,7 +385,7 @@
     ],
     "jobs": [
         {
-            "downloads": 0,
+            "downloads": 2,
             "requires": "7.2.0",
             "requires_php": "8.2",
             "sha256": "071e87f98308a3145da165a31467fc0b69241936b2ccf40acb728f9572fa1ef7",
@@ -459,7 +459,17 @@
     ],
     "lms": [
         {
-            "downloads": 2,
+            "downloads": 0,
+            "requires": "7.2.0.beta2",
+            "requires_php": "8.2",
+            "sha256": "e20b105fc5267c5b54ef1796372b604bd896ffbcd732b74b0277339d74e6d86c",
+            "size": 346515,
+            "tested": "7.2",
+            "url": "https://github.com/mindstellar/shopclass-plugin-lms/releases/download/v1.0.0-beta4/lms_1.0.0-beta4.zip",
+            "version": "1.0.0-beta4"
+        },
+        {
+            "downloads": 3,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "8df1b99a1aa8e2fd844e1483f596764a73693abe1c2cf307fa9dc194cc247224",
@@ -1105,7 +1115,7 @@
     ],
     "shop-emails": [
         {
-            "downloads": 2,
+            "downloads": 3,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "29b37a81038f80c009fe49534718c0684d4e5f8d5daad7c9a79cfa62b8f51c63",
