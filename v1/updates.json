@@ -55,6 +55,16 @@
     ],
     "booking": [
         {
+            "downloads": 0,
+            "requires": "7.0.0",
+            "requires_php": "8.0",
+            "sha256": "52a31b1c98eacd43383e4fcaf5d57762cbd1c84fc41fb7fe04dba5134f7b0d8c",
+            "size": 92629,
+            "tested": "7.0",
+            "url": "https://github.com/mindstellar/shopclass-plugin-booking/releases/download/v0.2.3/booking_0.2.3.zip",
+            "version": "0.2.3"
+        },
+        {
             "downloads": 12,
             "requires": "7.0.0",
             "requires_php": "8.0",
@@ -633,6 +643,16 @@
     ],
     "paypal": [
         {
+            "downloads": 0,
+            "requires": "7.0.0",
+            "requires_php": "8.0",
+            "sha256": "ab224e62df9df891bfb4d9ad6e0901efabbaed7587667992ba7152919eee30f1",
+            "size": 50433,
+            "tested": "7.0",
+            "url": "https://github.com/mindstellar/shopclass-plugin-paypal/releases/download/v0.2.0/paypal_0.2.0.zip",
+            "version": "0.2.0"
+        },
+        {
             "downloads": 13,
             "requires": "7.0.0",
             "requires_php": "8.0",
@@ -758,6 +778,16 @@
         }
     ],
     "razorpay": [
+        {
+            "downloads": 0,
+            "requires": "7.1.0",
+            "requires_php": "8.2",
+            "sha256": "5f2361834d5425adebd6e2380f7089d8e43c9d69099015f78be3c3d8de072f35",
+            "size": 48499,
+            "tested": "7.1",
+            "url": "https://github.com/mindstellar/shopclass-plugin-razorpay/releases/download/v0.3.0/razorpay_0.3.0.zip",
+            "version": "0.3.0"
+        },
         {
             "downloads": 7,
             "requires": "7.1.0",
@@ -1031,6 +1061,16 @@
     ],
     "shop-emails": [
         {
+            "downloads": 0,
+            "requires": "7.1.0",
+            "requires_php": "8.2",
+            "sha256": "29b37a81038f80c009fe49534718c0684d4e5f8d5daad7c9a79cfa62b8f51c63",
+            "size": 47217,
+            "tested": "7.1",
+            "url": "https://github.com/mindstellar/shopclass-plugin-shop-emails/releases/download/v0.1.4/shop-emails_0.1.4.zip",
+            "version": "0.1.4"
+        },
+        {
             "downloads": 27,
             "requires": "7.1.0",
             "requires_php": "8.2",
@@ -1062,6 +1102,16 @@
         }
     ],
     "stripe": [
+        {
+            "downloads": 0,
+            "requires": "7.0.0",
+            "requires_php": "8.0",
+            "sha256": "47acdd36a49f58505ba40a64dd521a27c07a65d467c3684ff929bde2321cf195",
+            "size": 46674,
+            "tested": "7.1",
+            "url": "https://github.com/mindstellar/shopclass-plugin-stripe/releases/download/v0.2.0/stripe_0.2.0.zip",
+            "version": "0.2.0"
+        },
         {
             "downloads": 17,
             "requires": "7.0.0",
