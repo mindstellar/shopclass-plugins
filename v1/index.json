@@ -57,7 +57,7 @@
         "categories": [
             "content-widgets"
         ],
-        "downloads": 113,
+        "downloads": 115,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-booking/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -217,6 +217,34 @@
     {
         "author": "Navjot Tomer (Mindstellar)",
         "categories": [
+            "content-widgets",
+            "payments"
+        ],
+        "downloads": 6,
+        "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-lms/main/assets/icon.svg",
+        "modes": [
+            "shop"
+        ],
+        "modes_declared": true,
+        "name": "LMS",
+        "requires_min": "7.1.0",
+        "short_description": "Sell courses from your shop: sections, lessons, quizzes, student progress and certificates; teachers can post their own courses.",
+        "slug": "lms",
+        "tags": [
+            "certificates",
+            "courses",
+            "education",
+            "lessons",
+            "lms",
+            "quizzes"
+        ],
+        "tested_max": "7.2",
+        "updated_at": "2026-12-16T17:40:24Z",
+        "version": "1.0.0-beta3"
+    },
+    {
+        "author": "Navjot Tomer (Mindstellar)",
+        "categories": [
             "integrations"
         ],
         "downloads": 126,
@@ -300,7 +328,7 @@
         "categories": [
             "payments"
         ],
-        "downloads": 112,
+        "downloads": 114,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-paypal/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -379,7 +407,7 @@
         "categories": [
             "payments"
         ],
-        "downloads": 88,
+        "downloads": 90,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-razorpay/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -537,7 +565,7 @@
         "categories": [
             "notifications"
         ],
-        "downloads": 81,
+        "downloads": 83,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-shop-emails/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -564,7 +592,7 @@
         "categories": [
             "payments"
         ],
-        "downloads": 261,
+        "downloads": 263,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-stripe/main/assets/icon.svg",
         "modes": [
             "classifieds",

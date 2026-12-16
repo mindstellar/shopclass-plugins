@@ -12,7 +12,7 @@
         "label": "Anti-spam"
     },
     {
-        "count": 6,
+        "count": 7,
         "description": "Widgets, page templates, custom forms, and other content-authoring building blocks.",
         "id": "content-widgets",
         "label": "Content & widgets"
@@ -48,7 +48,7 @@
         "label": "Notifications"
     },
     {
-        "count": 3,
+        "count": 4,
         "description": "Payment gateways, paid listing plans, and other monetization of the marketplace.",
         "id": "payments",
         "label": "Payments"

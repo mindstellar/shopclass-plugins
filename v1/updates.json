@@ -55,7 +55,7 @@
     ],
     "booking": [
         {
-            "downloads": 0,
+            "downloads": 2,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "52a31b1c98eacd43383e4fcaf5d57762cbd1c84fc41fb7fe04dba5134f7b0d8c",
@@ -445,6 +445,38 @@
             "version": "0.1.0"
         }
     ],
+    "lms": [
+        {
+            "downloads": 0,
+            "requires": "7.2.0.beta2",
+            "requires_php": "8.2",
+            "sha256": "8df1b99a1aa8e2fd844e1483f596764a73693abe1c2cf307fa9dc194cc247224",
+            "size": 346408,
+            "tested": "7.2",
+            "url": "https://github.com/mindstellar/shopclass-plugin-lms/releases/download/v1.0.0-beta3/lms_1.0.0-beta3.zip",
+            "version": "1.0.0-beta3"
+        },
+        {
+            "downloads": 3,
+            "requires": "7.1.0",
+            "requires_php": "8.2",
+            "sha256": "9236af0f1cae3b8d76ecd984220af3f1f41d36743af4a0c6296060efbbb83509",
+            "size": 185359,
+            "tested": "7.1",
+            "url": "https://github.com/mindstellar/shopclass-plugin-lms/releases/download/v1.0.0-beta2/lms_1.0.0-beta2.zip",
+            "version": "1.0.0-beta2"
+        },
+        {
+            "downloads": 3,
+            "requires": "7.1.0",
+            "requires_php": "8.2",
+            "sha256": "5750a766d1be8942f10d6194db8544197320137c7f37ac5bb5666c7df8524413",
+            "size": 184639,
+            "tested": "7.1",
+            "url": "https://github.com/mindstellar/shopclass-plugin-lms/releases/download/v1.0.0-beta1/lms_1.0.0-beta1.zip",
+            "version": "1.0.0-beta1"
+        }
+    ],
     "locationiq": [
         {
             "downloads": 6,
@@ -643,7 +675,7 @@
     ],
     "paypal": [
         {
-            "downloads": 0,
+            "downloads": 2,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "ab224e62df9df891bfb4d9ad6e0901efabbaed7587667992ba7152919eee30f1",
@@ -779,7 +811,7 @@
     ],
     "razorpay": [
         {
-            "downloads": 0,
+            "downloads": 2,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "5f2361834d5425adebd6e2380f7089d8e43c9d69099015f78be3c3d8de072f35",
@@ -1061,7 +1093,7 @@
     ],
     "shop-emails": [
         {
-            "downloads": 0,
+            "downloads": 2,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "29b37a81038f80c009fe49534718c0684d4e5f8d5daad7c9a79cfa62b8f51c63",
@@ -1103,7 +1135,7 @@
     ],
     "stripe": [
         {
-            "downloads": 0,
+            "downloads": 2,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "47acdd36a49f58505ba40a64dd521a27c07a65d467c3684ff929bde2321cf195",
