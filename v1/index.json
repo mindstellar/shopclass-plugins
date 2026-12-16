@@ -188,6 +188,34 @@
         "version": "0.1.2"
     },
     {
+        "author": "Mindstellar",
+        "categories": [
+            "content-widgets",
+            "listings-moderation"
+        ],
+        "downloads": 0,
+        "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-jobs/main/assets/icon.svg",
+        "modes": [
+            "classifieds"
+        ],
+        "modes_declared": true,
+        "name": "Jobs",
+        "requires_min": "7.2.0",
+        "short_description": "Job listings with private applications: employers sort applicants by hiring stage and plan interviews; candidates track their applications.",
+        "slug": "jobs",
+        "tags": [
+            "applications",
+            "careers",
+            "hiring",
+            "interviews",
+            "jobs",
+            "resumes"
+        ],
+        "tested_max": null,
+        "updated_at": "2026-12-16T18:05:09Z",
+        "version": "1.0.0-beta1"
+    },
+    {
         "author": "Navjot Tomer (Mindstellar)",
         "categories": [
             "admin-tools"
@@ -220,7 +248,7 @@
             "content-widgets",
             "payments"
         ],
-        "downloads": 6,
+        "downloads": 10,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-lms/main/assets/icon.svg",
         "modes": [
             "shop"

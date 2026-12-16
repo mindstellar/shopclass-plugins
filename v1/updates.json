@@ -383,6 +383,18 @@
             "version": "0.1.0"
         }
     ],
+    "jobs": [
+        {
+            "downloads": 0,
+            "requires": "7.2.0",
+            "requires_php": "8.2",
+            "sha256": "071e87f98308a3145da165a31467fc0b69241936b2ccf40acb728f9572fa1ef7",
+            "size": 403422,
+            "tested": null,
+            "url": "https://github.com/mindstellar/shopclass-plugin-jobs/releases/download/v1.0.0-beta1/jobs_1.0.0-beta1.zip",
+            "version": "1.0.0-beta1"
+        }
+    ],
     "listing-import": [
         {
             "downloads": 11,
@@ -447,7 +459,7 @@
     ],
     "lms": [
         {
-            "downloads": 0,
+            "downloads": 2,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "8df1b99a1aa8e2fd844e1483f596764a73693abe1c2cf307fa9dc194cc247224",
@@ -457,7 +469,7 @@
             "version": "1.0.0-beta3"
         },
         {
-            "downloads": 3,
+            "downloads": 4,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "9236af0f1cae3b8d76ecd984220af3f1f41d36743af4a0c6296060efbbb83509",
@@ -467,7 +479,7 @@
             "version": "1.0.0-beta2"
         },
         {
-            "downloads": 3,
+            "downloads": 4,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "5750a766d1be8942f10d6194db8544197320137c7f37ac5bb5666c7df8524413",
