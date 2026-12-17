@@ -9,7 +9,7 @@
     "funding": null,
     "homepage": "https://github.com/mindstellar/shopclass-plugin-locationiq",
     "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-locationiq/main/assets/icon.svg",
-    "latest_version": "0.1.4",
+    "latest_version": "0.1.5",
     "license": "GPL-3.0-or-later",
     "modes": [
         "classifieds",
@@ -38,10 +38,22 @@
         "locationiq",
         "maps"
     ],
-    "tested_max": "7.0",
+    "tested_max": "7.2",
     "type": "plugin",
-    "updated_at": "2026-11-19T11:59:44Z",
+    "updated_at": "2026-12-17T11:01:21Z",
     "versions": [
+        {
+            "changelog_html": "<h3>Changed</h3>\n<ul><li>Tested with Shopclass 7.2.</li></ul>",
+            "downloads": 0,
+            "published_at": "2026-12-17T11:01:21Z",
+            "requires": "7.0.0",
+            "requires_php": "8.0",
+            "sha256": "0f27ecce6cc91ffd0cd4ca71e6f0ac00723664b035a88188b921b35fd4b5eb84",
+            "size": 243310,
+            "tested": "7.2",
+            "url": "https://github.com/mindstellar/shopclass-plugin-locationiq/releases/download/v0.1.5/locationiq_0.1.5.zip",
+            "version": "0.1.5"
+        },
         {
             "changelog_html": "<h3>Changed</h3>\n<ul><li>Admin pages are under Plugins → LocationIQ Geocoder.</li></ul>",
             "downloads": 6,

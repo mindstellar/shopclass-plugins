@@ -48,16 +48,16 @@
             "meta-pixel",
             "shop"
         ],
-        "tested_max": "7.0",
-        "updated_at": "2026-11-19T11:59:12Z",
-        "version": "0.1.2"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T11:00:12Z",
+        "version": "0.1.3"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
         "categories": [
             "content-widgets"
         ],
-        "downloads": 117,
+        "downloads": 118,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-booking/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -76,9 +76,9 @@
             "ical",
             "rentals"
         ],
-        "tested_max": "7.0",
-        "updated_at": "2026-12-16T17:37:24Z",
-        "version": "0.2.3"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T11:00:31Z",
+        "version": "0.2.4"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
@@ -102,9 +102,9 @@
             "cloudflare",
             "purge"
         ],
-        "tested_max": "7.1",
-        "updated_at": "2026-11-03T12:12:46Z",
-        "version": "1.3.1"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T11:00:45Z",
+        "version": "1.3.2"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
@@ -112,7 +112,7 @@
             "listings-moderation",
             "storage-media"
         ],
-        "downloads": 439,
+        "downloads": 442,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-digital-goods/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -129,9 +129,9 @@
             "downloads",
             "files"
         ],
-        "tested_max": "7.1",
-        "updated_at": "2026-11-25T11:25:10Z",
-        "version": "2.5.0"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T10:49:13Z",
+        "version": "2.6.0"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
@@ -183,9 +183,9 @@
             "google",
             "maps"
         ],
-        "tested_max": "7.0",
-        "updated_at": "2026-11-19T11:59:33Z",
-        "version": "0.1.2"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T11:00:45Z",
+        "version": "0.1.3"
     },
     {
         "author": "Mindstellar",
@@ -193,7 +193,7 @@
             "content-widgets",
             "listings-moderation"
         ],
-        "downloads": 2,
+        "downloads": 3,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-jobs/main/assets/icon.svg",
         "modes": [
             "classifieds"
@@ -238,9 +238,9 @@
             "import",
             "rss"
         ],
-        "tested_max": "7.0",
-        "updated_at": "2026-11-18T12:27:54Z",
-        "version": "0.3.2"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T11:01:24Z",
+        "version": "0.3.3"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
@@ -248,7 +248,7 @@
             "content-widgets",
             "payments"
         ],
-        "downloads": 17,
+        "downloads": 18,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-lms/main/assets/icon.svg",
         "modes": [
             "shop"
@@ -293,9 +293,9 @@
             "locationiq",
             "maps"
         ],
-        "tested_max": "7.0",
-        "updated_at": "2026-11-19T11:59:44Z",
-        "version": "0.1.4"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T11:01:21Z",
+        "version": "0.1.5"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
@@ -320,9 +320,9 @@
             "openstreetmap",
             "search"
         ],
-        "tested_max": "7.1",
-        "updated_at": "2026-11-19T11:59:39Z",
-        "version": "0.1.3"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T11:01:37Z",
+        "version": "0.1.4"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
@@ -347,16 +347,16 @@
             "performance",
             "purge"
         ],
-        "tested_max": "7.1",
-        "updated_at": "2026-11-03T12:12:54Z",
-        "version": "0.6.1"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T11:01:16Z",
+        "version": "0.6.2"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
         "categories": [
             "payments"
         ],
-        "downloads": 114,
+        "downloads": 115,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-paypal/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -373,9 +373,9 @@
             "payments",
             "paypal"
         ],
-        "tested_max": "7.0",
-        "updated_at": "2026-12-16T17:38:06Z",
-        "version": "0.2.0"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T11:01:29Z",
+        "version": "0.2.1"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
@@ -399,9 +399,9 @@
             "promotions",
             "shop"
         ],
-        "tested_max": "7.1",
-        "updated_at": "2026-11-19T11:59:41Z",
-        "version": "0.2.2"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T11:03:41Z",
+        "version": "0.2.3"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
@@ -435,7 +435,7 @@
         "categories": [
             "payments"
         ],
-        "downloads": 90,
+        "downloads": 91,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-razorpay/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -454,9 +454,9 @@
             "razorpay",
             "upi"
         ],
-        "tested_max": "7.1",
-        "updated_at": "2026-12-16T17:37:23Z",
-        "version": "0.3.0"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T11:02:24Z",
+        "version": "0.3.1"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
@@ -584,16 +584,16 @@
             "tracking",
             "zones"
         ],
-        "tested_max": "7.1",
-        "updated_at": "2026-11-19T12:00:33Z",
-        "version": "0.3.3"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T11:03:24Z",
+        "version": "0.3.4"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
         "categories": [
             "notifications"
         ],
-        "downloads": 84,
+        "downloads": 85,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-shop-emails/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -611,16 +611,16 @@
             "newsletter",
             "shop"
         ],
-        "tested_max": "7.1",
-        "updated_at": "2026-12-16T17:36:32Z",
-        "version": "0.1.4"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T11:03:06Z",
+        "version": "0.1.5"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
         "categories": [
             "payments"
         ],
-        "downloads": 263,
+        "downloads": 264,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-stripe/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -638,9 +638,9 @@
             "payments",
             "stripe"
         ],
-        "tested_max": "7.1",
-        "updated_at": "2026-12-16T17:37:05Z",
-        "version": "0.2.0"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T11:03:04Z",
+        "version": "0.2.1"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
@@ -666,9 +666,9 @@
             "tax",
             "vat"
         ],
-        "tested_max": "7.1",
-        "updated_at": "2026-11-19T12:00:58Z",
-        "version": "0.3.1"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T11:03:56Z",
+        "version": "0.3.2"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
@@ -694,9 +694,9 @@
             "shop",
             "tax"
         ],
-        "tested_max": "7.1",
-        "updated_at": "2026-11-19T12:00:36Z",
-        "version": "0.2.3"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T11:03:50Z",
+        "version": "0.2.4"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
@@ -720,9 +720,9 @@
             "schedule",
             "timetable"
         ],
-        "tested_max": "7.1",
-        "updated_at": "2026-12-14T08:05:48Z",
-        "version": "0.1.2"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T11:03:47Z",
+        "version": "0.1.3"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
@@ -748,8 +748,8 @@
             "texts",
             "translation"
         ],
-        "tested_max": "7.1",
-        "updated_at": "2026-12-12T17:41:26Z",
-        "version": "0.1.4"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T11:04:04Z",
+        "version": "0.1.5"
     }
 ]
