@@ -3,13 +3,14 @@
 Plugin Name: Required Registration Fields
 Plugin URI: https://github.com/mindstellar/shopclass-plugins
 Description: Ask for more than a name and an email when someone registers, and require the fields you pick.
-Version: 2.0.2
+Version: 2.0.3
 Author: Navjot Tomer (Mindstellar)
 Author URI: https://mindstellar.com
 Short Name: required-registration-fields
 Requires Shopclass: 6.1.0
 Tested up to: 7.1
 Requires PHP: 8.0
+Modes: classifieds, shop
 Support URI: https://github.com/mindstellar/shopclass-plugins/issues
 */
 

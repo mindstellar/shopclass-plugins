@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.2
+
+### Changed
+
+- Marked as working on shop sites as well as classifieds sites.
+
 ## 1.0.1
 
 ### Changed
