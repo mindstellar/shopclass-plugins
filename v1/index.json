@@ -139,7 +139,7 @@
             "admin-tools",
             "integrations"
         ],
-        "downloads": 210,
+        "downloads": 211,
         "icon": "assets/google-analytics/assets/icon.svg",
         "modes": [
             "classifieds"
@@ -248,7 +248,7 @@
             "content-widgets",
             "payments"
         ],
-        "downloads": 11,
+        "downloads": 15,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-lms/main/assets/icon.svg",
         "modes": [
             "shop"
@@ -267,8 +267,8 @@
             "quizzes"
         ],
         "tested_max": "7.2",
-        "updated_at": "2026-12-16T18:28:27Z",
-        "version": "1.0.0-beta4"
+        "updated_at": "2026-12-17T03:15:28Z",
+        "version": "1.0.0-beta5"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
@@ -409,7 +409,7 @@
             "content-widgets",
             "integrations"
         ],
-        "downloads": 233,
+        "downloads": 234,
         "icon": "assets/qr-code/assets/icon.svg",
         "modes": [
             "classifieds"
