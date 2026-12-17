@@ -10,12 +10,13 @@
     "funding": null,
     "homepage": "https://github.com/mindstellar/shopclass",
     "icon": "assets/sample-forms/assets/icon.svg",
-    "latest_version": "1.0.2",
+    "latest_version": "1.0.3",
     "license": "GPL-3.0-or-later",
     "modes": [
-        "classifieds"
+        "classifieds",
+        "shop"
     ],
-    "modes_declared": false,
+    "modes_declared": true,
     "name": "Sample Forms",
     "requires_min": "6.1.0",
     "screenshots": [
@@ -39,8 +40,20 @@
     ],
     "tested_max": "6.4",
     "type": "plugin",
-    "updated_at": "2026-09-25T03:56:45Z",
+    "updated_at": "2026-12-17T11:40:40Z",
     "versions": [
+        {
+            "changelog_html": "<h3>Changed</h3>\n<ul><li>Marked as working on shop sites as well as classifieds sites.</li></ul>",
+            "downloads": 0,
+            "published_at": "2026-12-17T11:40:40Z",
+            "requires": "6.1.0",
+            "requires_php": "8.0",
+            "sha256": "932c47e015c792029f66e7380a3b91e790de60e370699f5bf19987bfbc3632f0",
+            "size": 110670,
+            "tested": "6.4",
+            "url": "https://github.com/mindstellar/shopclass-plugins/releases/download/sample-forms-v1.0.3/sample-forms_1.0.3.zip",
+            "version": "1.0.3"
+        },
         {
             "changelog_html": "<h3>Changed</h3>\n<ul><li>Tested up to Shopclass 6.4.</li></ul>",
             "downloads": 96,

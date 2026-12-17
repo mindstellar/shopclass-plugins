@@ -9,12 +9,13 @@
     "funding": null,
     "homepage": "https://github.com/mindstellar/shopclass",
     "icon": "assets/sample-widgets/assets/icon.svg",
-    "latest_version": "1.0.3",
+    "latest_version": "1.0.4",
     "license": "GPL-3.0-or-later",
     "modes": [
-        "classifieds"
+        "classifieds",
+        "shop"
     ],
-    "modes_declared": false,
+    "modes_declared": true,
     "name": "Sample Widgets",
     "requires_min": "6.1.0",
     "screenshots": [
@@ -38,8 +39,20 @@
     ],
     "tested_max": "6.4",
     "type": "plugin",
-    "updated_at": "2026-09-26T06:48:59Z",
+    "updated_at": "2026-12-17T11:40:45Z",
     "versions": [
+        {
+            "changelog_html": "<h3>Changed</h3>\n<ul><li>Marked as working on shop sites as well as classifieds sites.</li></ul>",
+            "downloads": 0,
+            "published_at": "2026-12-17T11:40:45Z",
+            "requires": "6.1.0",
+            "requires_php": "8.0",
+            "sha256": "6e60e18964298a1af3bafa951876701dd023270c3b27d112f47840bf7e6013ee",
+            "size": 252805,
+            "tested": "6.4",
+            "url": "https://github.com/mindstellar/shopclass-plugins/releases/download/sample-widgets-v1.0.4/sample-widgets_1.0.4.zip",
+            "version": "1.0.4"
+        },
         {
             "changelog_html": "<h3>Fixed</h3>\n<ul><li>On Shopclass 6.4 the category list is built when the widget form opens, not on every page.</li></ul>",
             "downloads": 87,
