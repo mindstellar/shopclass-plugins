@@ -55,7 +55,7 @@
     ],
     "booking": [
         {
-            "downloads": 4,
+            "downloads": 5,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "52a31b1c98eacd43383e4fcaf5d57762cbd1c84fc41fb7fe04dba5134f7b0d8c",
@@ -229,6 +229,16 @@
     ],
     "digital-goods": [
         {
+            "downloads": 0,
+            "requires": "7.0.0",
+            "requires_php": "8.0",
+            "sha256": "71fc247a918bb5648c9eb902bfc35f8aba529df0a06bc673efce9823bcfcaf5a",
+            "size": 56874,
+            "tested": "7.2",
+            "url": "https://github.com/mindstellar/shopclass-plugin-digital-goods/releases/download/v2.6.0/digital-goods_2.6.0.zip",
+            "version": "2.6.0"
+        },
+        {
             "downloads": 27,
             "requires": "7.0.0",
             "requires_php": "8.0",
@@ -385,7 +395,7 @@
     ],
     "jobs": [
         {
-            "downloads": 2,
+            "downloads": 3,
             "requires": "7.2.0",
             "requires_php": "8.2",
             "sha256": "071e87f98308a3145da165a31467fc0b69241936b2ccf40acb728f9572fa1ef7",
@@ -459,7 +469,7 @@
     ],
     "lms": [
         {
-            "downloads": 2,
+            "downloads": 3,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "4b8381b70d2ae37033985079ed2401179b2b1e70c1ce2b1f0e7ce883b5195b68",
@@ -707,7 +717,7 @@
     ],
     "paypal": [
         {
-            "downloads": 2,
+            "downloads": 3,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "ab224e62df9df891bfb4d9ad6e0901efabbaed7587667992ba7152919eee30f1",
@@ -843,7 +853,7 @@
     ],
     "razorpay": [
         {
-            "downloads": 2,
+            "downloads": 3,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "5f2361834d5425adebd6e2380f7089d8e43c9d69099015f78be3c3d8de072f35",
@@ -1125,7 +1135,7 @@
     ],
     "shop-emails": [
         {
-            "downloads": 3,
+            "downloads": 4,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "29b37a81038f80c009fe49534718c0684d4e5f8d5daad7c9a79cfa62b8f51c63",
@@ -1167,7 +1177,7 @@
     ],
     "stripe": [
         {
-            "downloads": 2,
+            "downloads": 3,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "47acdd36a49f58505ba40a64dd521a27c07a65d467c3684ff929bde2321cf195",
