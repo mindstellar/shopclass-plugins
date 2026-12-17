@@ -3,12 +3,12 @@
 Plugin Name: Sample Widgets
 Plugin URI: https://github.com/mindstellar/shopclass
 Description: Reference plugin showing how to register functional widgets through the widget-type registry: a static notice, a live "recent listings" list, a category-filtered list, and a super-admin-gated raw embed.
-Version: 1.0.4
+Version: 1.0.5
 Author: Navjot Tomer (Mindstellar)
 Author URI: https://mindstellar.com
 Short Name: sample-widgets
 Requires Shopclass: 6.1.0
-Tested up to: 6.4
+Tested up to: 7.2
 Requires PHP: 8.0
 Modes: classifieds, shop
 */

@@ -3,12 +3,12 @@
 Plugin Name: Age Warning
 Plugin URI: https://github.com/mindstellar/shopclass-plugins
 Description: Show an age-confirmation notice before a visitor sees adult content, and remember the answer.
-Version: 2.0.2
+Version: 2.0.3
 Author: Navjot Tomer (Mindstellar)
 Author URI: https://mindstellar.com
 Short Name: age-warning
 Requires Shopclass: 6.1.0
-Tested up to: 6.4
+Tested up to: 7.2
 Requires PHP: 8.0
 Modes: classifieds, shop
 Support URI: https://github.com/mindstellar/shopclass-plugins/issues
