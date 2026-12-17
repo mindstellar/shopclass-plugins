@@ -5,7 +5,7 @@
             "admin-tools",
             "content-widgets"
         ],
-        "downloads": 209,
+        "downloads": 212,
         "icon": "assets/age-warning/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -22,16 +22,16 @@
             "compliance",
             "consent"
         ],
-        "tested_max": "6.4",
-        "updated_at": "2026-12-17T11:40:39Z",
-        "version": "2.0.2"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T19:02:35Z",
+        "version": "2.0.3"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
         "categories": [
             "integrations"
         ],
-        "downloads": 71,
+        "downloads": 72,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-analytics/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -58,7 +58,7 @@
         "categories": [
             "content-widgets"
         ],
-        "downloads": 120,
+        "downloads": 121,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-booking/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -86,7 +86,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 885,
+        "downloads": 886,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-cloudflare/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -113,7 +113,7 @@
             "listings-moderation",
             "storage-media"
         ],
-        "downloads": 443,
+        "downloads": 445,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-digital-goods/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -140,7 +140,7 @@
             "admin-tools",
             "integrations"
         ],
-        "downloads": 212,
+        "downloads": 214,
         "icon": "assets/google-analytics/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -158,16 +158,16 @@
             "gtag",
             "tracking"
         ],
-        "tested_max": "6.4",
-        "updated_at": "2026-12-17T11:40:38Z",
-        "version": "1.0.2"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T19:02:48Z",
+        "version": "1.0.3"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
         "categories": [
             "integrations"
         ],
-        "downloads": 42,
+        "downloads": 44,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-google-geocoder/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -222,7 +222,7 @@
         "categories": [
             "admin-tools"
         ],
-        "downloads": 297,
+        "downloads": 298,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-listing-import/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -250,7 +250,7 @@
             "content-widgets",
             "payments"
         ],
-        "downloads": 18,
+        "downloads": 19,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-lms/main/assets/icon.svg",
         "modes": [
             "shop"
@@ -304,7 +304,7 @@
         "categories": [
             "search"
         ],
-        "downloads": 38,
+        "downloads": 39,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-map-search/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -331,7 +331,7 @@
         "categories": [
             "admin-tools"
         ],
-        "downloads": 508,
+        "downloads": 509,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-nginx-cache/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -358,7 +358,7 @@
         "categories": [
             "payments"
         ],
-        "downloads": 117,
+        "downloads": 118,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-paypal/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -384,7 +384,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 90,
+        "downloads": 92,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-promotions/main/assets/icon.svg",
         "modes": [
             "shop"
@@ -411,7 +411,7 @@
             "content-widgets",
             "integrations"
         ],
-        "downloads": 235,
+        "downloads": 239,
         "icon": "assets/qr-code/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -429,16 +429,16 @@
             "qr",
             "share"
         ],
-        "tested_max": "6.4",
-        "updated_at": "2026-12-17T11:40:40Z",
-        "version": "2.0.2"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T19:02:39Z",
+        "version": "2.0.3"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
         "categories": [
             "payments"
         ],
-        "downloads": 93,
+        "downloads": 94,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-razorpay/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -467,7 +467,7 @@
             "admin-tools",
             "listings-moderation"
         ],
-        "downloads": 267,
+        "downloads": 270,
         "icon": "assets/registered-users-only/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -484,9 +484,9 @@
             "members-only",
             "private-site"
         ],
-        "tested_max": "6.4",
-        "updated_at": "2026-12-17T11:40:39Z",
-        "version": "2.1.1"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T19:02:34Z",
+        "version": "2.1.2"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
@@ -494,7 +494,7 @@
             "admin-tools",
             "anti-spam"
         ],
-        "downloads": 236,
+        "downloads": 239,
         "icon": "assets/required-registration-fields/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -511,9 +511,9 @@
             "signup",
             "validation"
         ],
-        "tested_max": "7.1",
-        "updated_at": "2026-12-17T11:40:39Z",
-        "version": "2.0.3"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T19:02:42Z",
+        "version": "2.0.4"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
@@ -521,7 +521,7 @@
             "anti-spam",
             "content-widgets"
         ],
-        "downloads": 249,
+        "downloads": 252,
         "icon": "assets/sample-forms/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -538,16 +538,16 @@
             "reference",
             "spam-filter"
         ],
-        "tested_max": "6.4",
-        "updated_at": "2026-12-17T11:40:40Z",
-        "version": "1.0.3"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T19:02:40Z",
+        "version": "1.0.4"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
         "categories": [
             "content-widgets"
         ],
-        "downloads": 330,
+        "downloads": 333,
         "icon": "assets/sample-widgets/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -564,16 +564,16 @@
             "reference",
             "widgets"
         ],
-        "tested_max": "6.4",
-        "updated_at": "2026-12-17T11:40:45Z",
-        "version": "1.0.4"
+        "tested_max": "7.2",
+        "updated_at": "2026-12-17T19:02:44Z",
+        "version": "1.0.5"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
         "categories": [
             "integrations"
         ],
-        "downloads": 104,
+        "downloads": 106,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-shipping/main/assets/icon.svg",
         "modes": [
             "shop"
@@ -600,7 +600,7 @@
         "categories": [
             "notifications"
         ],
-        "downloads": 87,
+        "downloads": 89,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-shop-emails/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -627,7 +627,7 @@
         "categories": [
             "payments"
         ],
-        "downloads": 266,
+        "downloads": 268,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-stripe/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -654,7 +654,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 103,
+        "downloads": 105,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-tax/main/assets/icon.svg",
         "modes": [
             "shop"
@@ -682,7 +682,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 27,
+        "downloads": 28,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-tax-gst/main/assets/icon.svg",
         "modes": [
             "shop"
@@ -710,7 +710,7 @@
         "categories": [
             "content-widgets"
         ],
-        "downloads": 28,
+        "downloads": 29,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-timetable/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -737,7 +737,7 @@
             "admin-tools",
             "localisation"
         ],
-        "downloads": 97,
+        "downloads": 100,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-translator/main/assets/icon.svg",
         "modes": [
             "classifieds",
