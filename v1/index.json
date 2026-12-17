@@ -30,7 +30,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 66,
+        "downloads": 69,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-analytics/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -57,7 +57,7 @@
         "categories": [
             "content-widgets"
         ],
-        "downloads": 115,
+        "downloads": 117,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-booking/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -139,7 +139,7 @@
             "admin-tools",
             "integrations"
         ],
-        "downloads": 211,
+        "downloads": 212,
         "icon": "assets/google-analytics/assets/icon.svg",
         "modes": [
             "classifieds"
@@ -248,7 +248,7 @@
             "content-widgets",
             "payments"
         ],
-        "downloads": 15,
+        "downloads": 17,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-lms/main/assets/icon.svg",
         "modes": [
             "shop"
@@ -409,7 +409,7 @@
             "content-widgets",
             "integrations"
         ],
-        "downloads": 234,
+        "downloads": 235,
         "icon": "assets/qr-code/assets/icon.svg",
         "modes": [
             "classifieds"

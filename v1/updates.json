@@ -23,7 +23,7 @@
     ],
     "analytics": [
         {
-            "downloads": 12,
+            "downloads": 15,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "8cddc81256dc0ee3fed197b1d8131d41483babacde54001023dd32383a303e53",
@@ -55,7 +55,7 @@
     ],
     "booking": [
         {
-            "downloads": 2,
+            "downloads": 4,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "52a31b1c98eacd43383e4fcaf5d57762cbd1c84fc41fb7fe04dba5134f7b0d8c",
@@ -331,7 +331,7 @@
     ],
     "google-analytics": [
         {
-            "downloads": 86,
+            "downloads": 87,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "2c76bf5a69f80c507421d2a4a66437aca6e1a49a1fd9dc1b218a339e239f81ec",
@@ -459,7 +459,7 @@
     ],
     "lms": [
         {
-            "downloads": 0,
+            "downloads": 2,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "4b8381b70d2ae37033985079ed2401179b2b1e70c1ce2b1f0e7ce883b5195b68",
@@ -821,7 +821,7 @@
     ],
     "qr-code": [
         {
-            "downloads": 101,
+            "downloads": 102,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "51d7530e797b5e8e5c039c0f3d27a8f6e9472b5dc2928c2d962cd37afb487e00",
