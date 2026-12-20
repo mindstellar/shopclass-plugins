@@ -31,7 +31,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 76,
+        "downloads": 77,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-analytics/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -113,7 +113,7 @@
             "listings-moderation",
             "storage-media"
         ],
-        "downloads": 450,
+        "downloads": 455,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-digital-goods/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -140,7 +140,7 @@
             "admin-tools",
             "integrations"
         ],
-        "downloads": 217,
+        "downloads": 218,
         "icon": "assets/google-analytics/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -277,7 +277,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 129,
+        "downloads": 130,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-locationiq/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -358,7 +358,7 @@
         "categories": [
             "payments"
         ],
-        "downloads": 118,
+        "downloads": 119,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-paypal/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -384,7 +384,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 96,
+        "downloads": 101,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-promotions/main/assets/icon.svg",
         "modes": [
             "shop"
@@ -411,7 +411,7 @@
             "content-widgets",
             "integrations"
         ],
-        "downloads": 246,
+        "downloads": 248,
         "icon": "assets/qr-code/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -438,7 +438,7 @@
         "categories": [
             "payments"
         ],
-        "downloads": 94,
+        "downloads": 95,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-razorpay/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -521,7 +521,7 @@
             "anti-spam",
             "content-widgets"
         ],
-        "downloads": 256,
+        "downloads": 257,
         "icon": "assets/sample-forms/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -573,7 +573,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 110,
+        "downloads": 117,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-shipping/main/assets/icon.svg",
         "modes": [
             "shop"
@@ -592,15 +592,15 @@
             "zones"
         ],
         "tested_max": "7.2",
-        "updated_at": "2026-12-17T11:03:24Z",
-        "version": "0.3.4"
+        "updated_at": "2026-12-19T11:14:32Z",
+        "version": "0.3.5"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
         "categories": [
             "notifications"
         ],
-        "downloads": 94,
+        "downloads": 99,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-shop-emails/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -627,7 +627,7 @@
         "categories": [
             "payments"
         ],
-        "downloads": 270,
+        "downloads": 272,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-stripe/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -636,25 +636,28 @@
         "modes_declared": true,
         "name": "Stripe Payment",
         "requires_min": "6.4.0",
-        "short_description": "Take card payments for credit packages through Stripe Checkout, with signed webhooks and refunds from the admin.",
+        "short_description": "Card payments for shop orders and credit packages through Stripe Checkout, with Stripe Tax, invoices, signed webhooks and admin refunds.",
         "slug": "stripe",
         "tags": [
             "billing",
             "cards",
             "checkout",
+            "invoices",
             "payments",
-            "stripe"
+            "stripe",
+            "tax",
+            "vat"
         ],
         "tested_max": "7.2",
-        "updated_at": "2026-12-17T11:03:04Z",
-        "version": "0.2.1"
+        "updated_at": "2026-12-20T08:46:42Z",
+        "version": "0.3.0"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
         "categories": [
             "integrations"
         ],
-        "downloads": 109,
+        "downloads": 114,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-tax/main/assets/icon.svg",
         "modes": [
             "shop"

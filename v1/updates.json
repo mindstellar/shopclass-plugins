@@ -43,7 +43,7 @@
     ],
     "analytics": [
         {
-            "downloads": 6,
+            "downloads": 7,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "b4c973015dea04cf3b0cb90431c4980b12d9f982fb144da06180622f26f8f782",
@@ -279,7 +279,7 @@
     ],
     "digital-goods": [
         {
-            "downloads": 11,
+            "downloads": 16,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "71fc247a918bb5648c9eb902bfc35f8aba529df0a06bc673efce9823bcfcaf5a",
@@ -391,7 +391,7 @@
     ],
     "google-analytics": [
         {
-            "downloads": 3,
+            "downloads": 4,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "12d1bf235f7bcecbbc493a6c05415a52ff2a2224f87872ea2b9669bf0365c93f",
@@ -611,7 +611,7 @@
     ],
     "locationiq": [
         {
-            "downloads": 2,
+            "downloads": 3,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "0f27ecce6cc91ffd0cd4ca71e6f0ac00723664b035a88188b921b35fd4b5eb84",
@@ -837,7 +837,7 @@
     ],
     "paypal": [
         {
-            "downloads": 3,
+            "downloads": 4,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "e8b90c8fbd8a81c908820686d46da2ec6c31b0b71a72d9b0dbad580e7ec707d9",
@@ -919,7 +919,7 @@
     ],
     "promotions": [
         {
-            "downloads": 8,
+            "downloads": 13,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "89c730ac1bbe25b6080519c9e9ceec4310ddd90ba0d2bd4736fa2ba98ceaf18c",
@@ -971,7 +971,7 @@
     ],
     "qr-code": [
         {
-            "downloads": 6,
+            "downloads": 8,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "80a30401a2b72eeb7f1f07347421839f620b04c2c9ce128e84f928b5bf736f5e",
@@ -1013,7 +1013,7 @@
     ],
     "razorpay": [
         {
-            "downloads": 3,
+            "downloads": 4,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "062e0477203f7b3800c86f57b3c3f639619011df84e13d5be78aa6abda109eae",
@@ -1219,7 +1219,7 @@
     ],
     "sample-forms": [
         {
-            "downloads": 3,
+            "downloads": 4,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "c285cbef922b957661035f08e88afeb91a38b7d2cede15cd1c2304c69526502d",
@@ -1313,7 +1313,17 @@
     ],
     "shipping": [
         {
-            "downloads": 8,
+            "downloads": 2,
+            "requires": "7.1.0",
+            "requires_php": "8.2",
+            "sha256": "830e192c02213200da0dea17775c93073977083f3f7c07d0d720bb138601f164",
+            "size": 44213,
+            "tested": "7.2",
+            "url": "https://github.com/mindstellar/shopclass-plugin-shipping/releases/download/v0.3.5/shipping_0.3.5.zip",
+            "version": "0.3.5"
+        },
+        {
+            "downloads": 13,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "eaad56c1596bdc40fe34f5440c29af059c868ae7c20b584513453208c6a24da9",
@@ -1395,7 +1405,7 @@
     ],
     "shop-emails": [
         {
-            "downloads": 9,
+            "downloads": 14,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "69728d6073bbc0bba1aa21a097859aa1cf108bb67fc59ad1590836c5ca21ce35",
@@ -1447,7 +1457,27 @@
     ],
     "stripe": [
         {
-            "downloads": 6,
+            "downloads": 0,
+            "requires": "7.0.0",
+            "requires_php": "8.0",
+            "sha256": "74a2621fcb1e74d643311e3a860be1d574254d18d5e9b2bb6e0044ea2b17fa51",
+            "size": 56610,
+            "tested": "7.2",
+            "url": "https://github.com/mindstellar/shopclass-plugin-stripe/releases/download/v0.3.0/stripe_0.3.0.zip",
+            "version": "0.3.0"
+        },
+        {
+            "downloads": 1,
+            "requires": "7.0.0",
+            "requires_php": "8.0",
+            "sha256": "9ecf361e142a4e2c1d7f2e3e93c299c0e932d20b5ca7b7a24572da29015dcf99",
+            "size": 56621,
+            "tested": "7.2",
+            "url": "https://github.com/mindstellar/shopclass-plugin-stripe/releases/download/v0.3.0-beta.1/stripe_0.3.0-beta.1.zip",
+            "version": "0.3.0-beta.1"
+        },
+        {
+            "downloads": 7,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "d15fb18d6bb75974a7a1771be53f42c4e68d62776bf0f0090c37f275bbd534d5",
@@ -1549,7 +1579,7 @@
     ],
     "tax": [
         {
-            "downloads": 8,
+            "downloads": 13,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "ae188a3f295a880aa1614bf9241d6c23d1af75903c0c53b1c1586d9e5763bcaf",
