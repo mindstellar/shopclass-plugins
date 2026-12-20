@@ -195,7 +195,7 @@
             "content-widgets",
             "listings-moderation"
         ],
-        "downloads": 3,
+        "downloads": 5,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-jobs/main/assets/icon.svg",
         "modes": [
             "classifieds"
@@ -250,14 +250,14 @@
             "content-widgets",
             "payments"
         ],
-        "downloads": 21,
+        "downloads": 23,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-lms/main/assets/icon.svg",
         "modes": [
             "shop"
         ],
         "modes_declared": true,
         "name": "LMS",
-        "requires_min": "7.1.0",
+        "requires_min": "7.2.0.beta2",
         "short_description": "Sell courses from your shop: sections, lessons, quizzes, student progress and certificates; teachers can post their own courses.",
         "slug": "lms",
         "tags": [

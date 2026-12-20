@@ -74,18 +74,6 @@
             "version": "0.3.0"
         },
         {
-            "changelog_html": "<h3>New</h3>\n<ul><li>Stripe Tax: Stripe adds VAT or sales tax at checkout. Settings show if Stripe Tax is set up in your Stripe account.</li><li>Stripe invoices: the buyer gets a Stripe invoice with a PDF.</li><li>Buyers can give a company name and a VAT number. Stripe checks the VAT number.</li><li>The admin order page shows the company, VAT number, VAT check, net, VAT and total. Needs Shopclass 7.2.0.beta7 or later.</li><li>A signed-in buyer&#039;s Stripe details are filled in on the next payment.</li></ul>\n<h3>Changed</h3>\n<ul><li>A part refund of a taxed order also refunds the matching part of the tax.</li><li>Payment events are read again from Stripe before the order changes.</li></ul>",
-            "downloads": 2,
-            "published_at": "2026-12-20T08:30:58Z",
-            "requires": "7.0.0",
-            "requires_php": "8.0",
-            "sha256": "9ecf361e142a4e2c1d7f2e3e93c299c0e932d20b5ca7b7a24572da29015dcf99",
-            "size": 56621,
-            "tested": "7.2",
-            "url": "https://github.com/mindstellar/shopclass-plugin-stripe/releases/download/v0.3.0-beta.1/stripe_0.3.0-beta.1.zip",
-            "version": "0.3.0-beta.1"
-        },
-        {
             "changelog_html": "<h3>Changed</h3>\n<ul><li>Tested with Shopclass 7.2.</li></ul>",
             "downloads": 7,
             "published_at": "2026-12-17T11:03:04Z",
