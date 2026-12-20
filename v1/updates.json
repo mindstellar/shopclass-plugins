@@ -475,6 +475,16 @@
     ],
     "jobs": [
         {
+            "downloads": 0,
+            "requires": "7.2.0",
+            "requires_php": "8.2",
+            "sha256": "4bd659af1d3da0fdd3a73a57317290c17708f66fa2cac46b93daef2bdf33abcb",
+            "size": 403352,
+            "tested": null,
+            "url": "https://github.com/mindstellar/shopclass-plugin-jobs/releases/download/v1.0.0/jobs_1.0.0.zip",
+            "version": "1.0.0"
+        },
+        {
             "downloads": 3,
             "requires": "7.2.0",
             "requires_php": "8.2",
@@ -558,6 +568,16 @@
         }
     ],
     "lms": [
+        {
+            "downloads": 0,
+            "requires": "7.2.0.beta2",
+            "requires_php": "8.2",
+            "sha256": "e7de78bea8f5623f1db4e547dcf787926fc05b15a3afb9b2c1d67b55915cd2fe",
+            "size": 346594,
+            "tested": "7.2",
+            "url": "https://github.com/mindstellar/shopclass-plugin-lms/releases/download/v1.0.0/lms_1.0.0.zip",
+            "version": "1.0.0"
+        },
         {
             "downloads": 5,
             "requires": "7.2.0.beta2",
@@ -1313,7 +1333,7 @@
     ],
     "shipping": [
         {
-            "downloads": 2,
+            "downloads": 4,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "830e192c02213200da0dea17775c93073977083f3f7c07d0d720bb138601f164",
@@ -1457,7 +1477,7 @@
     ],
     "stripe": [
         {
-            "downloads": 0,
+            "downloads": 2,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "74a2621fcb1e74d643311e3a860be1d574254d18d5e9b2bb6e0044ea2b17fa51",
@@ -1467,7 +1487,7 @@
             "version": "0.3.0"
         },
         {
-            "downloads": 1,
+            "downloads": 2,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "9ecf361e142a4e2c1d7f2e3e93c299c0e932d20b5ca7b7a24572da29015dcf99",
