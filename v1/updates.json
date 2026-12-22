@@ -85,7 +85,7 @@
     ],
     "booking": [
         {
-            "downloads": 5,
+            "downloads": 6,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "51a0cf8051466a6c41e4223329ff387e4e41d88617ca1463ce04a022f395c7e0",
@@ -433,7 +433,7 @@
     ],
     "google-geocoder": [
         {
-            "downloads": 5,
+            "downloads": 7,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "17952c71412dce4c480eb809c2681f6597f939f52b42b0aef69562484e22e236",
@@ -559,6 +559,16 @@
     ],
     "lms": [
         {
+            "downloads": 0,
+            "requires": "7.2.0.beta2",
+            "requires_php": "8.2",
+            "sha256": "88bf059703ea91b7db9bb7b9397aa4dc28bd40257de9c31333963d9b13474f14",
+            "size": 347103,
+            "tested": "7.2",
+            "url": "https://github.com/mindstellar/shopclass-plugin-lms/releases/download/v1.0.1/lms_1.0.1.zip",
+            "version": "1.0.1"
+        },
+        {
             "downloads": 3,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
@@ -571,7 +581,7 @@
     ],
     "locationiq": [
         {
-            "downloads": 3,
+            "downloads": 4,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "0f27ecce6cc91ffd0cd4ca71e6f0ac00723664b035a88188b921b35fd4b5eb84",
@@ -633,7 +643,7 @@
     ],
     "map-search": [
         {
-            "downloads": 5,
+            "downloads": 6,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "013dd3dc852f844270076271a65f42bc2919b604f05e6bd69ab18999be5b9422",
@@ -685,7 +695,7 @@
     ],
     "nginx-cache": [
         {
-            "downloads": 5,
+            "downloads": 6,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "567be424f30008bc4e16ffca17a8b2837a961d7bf8081717717ec2d762807f5e",
@@ -1417,7 +1427,7 @@
     ],
     "stripe": [
         {
-            "downloads": 4,
+            "downloads": 8,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "74a2621fcb1e74d643311e3a860be1d574254d18d5e9b2bb6e0044ea2b17fa51",
@@ -1725,7 +1735,7 @@
     ],
     "translator": [
         {
-            "downloads": 11,
+            "downloads": 12,
             "requires": "7.0.6",
             "requires_php": "8.0",
             "sha256": "5a73d093a83d93efbae906b3742acab2fbdb6e49443b6db5dc76774ee429031c",
