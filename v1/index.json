@@ -250,7 +250,7 @@
             "content-widgets",
             "payments"
         ],
-        "downloads": 24,
+        "downloads": 26,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-lms/main/assets/icon.svg",
         "modes": [
             "shop"

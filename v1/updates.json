@@ -559,7 +559,7 @@
     ],
     "lms": [
         {
-            "downloads": 0,
+            "downloads": 2,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "88bf059703ea91b7db9bb7b9397aa4dc28bd40257de9c31333963d9b13474f14",
