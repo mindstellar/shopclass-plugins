@@ -30,7 +30,7 @@ Which package does this PR touch? `plugins/<slug>` or `external/<slug>.json`:
       is sanitised on input, escaped on output
 - [ ] I ran `tools/package-lint.php` locally against this package and it exited `0` (see
       CONTRIBUTING.md §2 for the exact command)
-- [ ] `LICENSE` is present and GPL-compatible, matching the SPDX id in `shopclass.json`
+- [ ] `LICENSE` is present and matches the SPDX id in `shopclass.json`; code copied from Shopclass or a GPL package stays GPL
 
 ## What does this package do?
 

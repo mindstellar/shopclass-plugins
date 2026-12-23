@@ -25,7 +25,7 @@ plugins/<slug>/
   shopclass.json      required — catalog metadata; validate against schema/package.schema.json
   README.md           recommended — long description, rendered on the detail screen
   CHANGELOG.md        recommended — newest entry must match the Version: header
-  LICENSE             required — GPL-compatible, matching the SPDX id in shopclass.json
+  LICENSE             required — any licence you choose, matching the SPDX id in shopclass.json
   assets/icon.svg     optional — artwork is optional; core renders a placeholder if you skip it
   .distignore         excludes dev files from the built zip
 ```

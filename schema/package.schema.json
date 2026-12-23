@@ -103,7 +103,7 @@
     },
     "license": {
       "type": "string",
-      "description": "SPDX identifier, e.g. \"GPL-3.0-or-later\". Must be GPL-compatible per PACKAGE-SPEC §11.",
+      "description": "SPDX identifier, e.g. \"GPL-3.0-or-later\", or \"LicenseRef-<name>\" for a licence of your own (PACKAGE-SPEC §11).",
       "minLength": 1
     }
   }
