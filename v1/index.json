@@ -31,7 +31,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 78,
+        "downloads": 79,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-analytics/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -140,7 +140,7 @@
             "admin-tools",
             "integrations"
         ],
-        "downloads": 220,
+        "downloads": 221,
         "icon": "assets/google-analytics/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -167,7 +167,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 48,
+        "downloads": 49,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-google-geocoder/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -222,7 +222,7 @@
         "categories": [
             "admin-tools"
         ],
-        "downloads": 301,
+        "downloads": 302,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-listing-import/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -358,7 +358,7 @@
         "categories": [
             "payments"
         ],
-        "downloads": 120,
+        "downloads": 121,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-paypal/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -411,7 +411,7 @@
             "content-widgets",
             "integrations"
         ],
-        "downloads": 250,
+        "downloads": 252,
         "icon": "assets/qr-code/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -494,7 +494,7 @@
             "admin-tools",
             "anti-spam"
         ],
-        "downloads": 249,
+        "downloads": 250,
         "icon": "assets/required-registration-fields/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -521,7 +521,7 @@
             "anti-spam",
             "content-widgets"
         ],
-        "downloads": 259,
+        "downloads": 260,
         "icon": "assets/sample-forms/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -547,7 +547,7 @@
         "categories": [
             "content-widgets"
         ],
-        "downloads": 340,
+        "downloads": 341,
         "icon": "assets/sample-widgets/assets/icon.svg",
         "modes": [
             "classifieds",

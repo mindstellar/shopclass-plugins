@@ -43,7 +43,7 @@
     ],
     "analytics": [
         {
-            "downloads": 8,
+            "downloads": 9,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "b4c973015dea04cf3b0cb90431c4980b12d9f982fb144da06180622f26f8f782",
@@ -391,7 +391,7 @@
     ],
     "google-analytics": [
         {
-            "downloads": 6,
+            "downloads": 7,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "12d1bf235f7bcecbbc493a6c05415a52ff2a2224f87872ea2b9669bf0365c93f",
@@ -433,7 +433,7 @@
     ],
     "google-geocoder": [
         {
-            "downloads": 8,
+            "downloads": 9,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "17952c71412dce4c480eb809c2681f6597f939f52b42b0aef69562484e22e236",
@@ -487,7 +487,7 @@
     ],
     "listing-import": [
         {
-            "downloads": 6,
+            "downloads": 7,
             "requires": "7.0",
             "requires_php": "8.0",
             "sha256": "d460232fd99d2a2c605b5926b968a4bb3a6da61405f65399bde453f0749714c7",
@@ -807,7 +807,7 @@
     ],
     "paypal": [
         {
-            "downloads": 5,
+            "downloads": 6,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "e8b90c8fbd8a81c908820686d46da2ec6c31b0b71a72d9b0dbad580e7ec707d9",
@@ -941,7 +941,7 @@
     ],
     "qr-code": [
         {
-            "downloads": 10,
+            "downloads": 12,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "80a30401a2b72eeb7f1f07347421839f620b04c2c9ce128e84f928b5bf736f5e",
@@ -1137,7 +1137,7 @@
     ],
     "required-registration-fields": [
         {
-            "downloads": 10,
+            "downloads": 11,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "580f6e2e80bd6e0a3ee894f1c36f7b73e1c605a197df7e2e18e553fdb915184f",
@@ -1189,7 +1189,7 @@
     ],
     "sample-forms": [
         {
-            "downloads": 6,
+            "downloads": 7,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "c285cbef922b957661035f08e88afeb91a38b7d2cede15cd1c2304c69526502d",
@@ -1231,7 +1231,7 @@
     ],
     "sample-widgets": [
         {
-            "downloads": 6,
+            "downloads": 7,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "10f3194d77e92749f331f7134ab7760b7e3ef38813a99f55ae7523d30a75bf6d",
