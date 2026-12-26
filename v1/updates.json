@@ -695,7 +695,7 @@
     ],
     "nginx-cache": [
         {
-            "downloads": 7,
+            "downloads": 8,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "567be424f30008bc4e16ffca17a8b2837a961d7bf8081717717ec2d762807f5e",
@@ -889,7 +889,7 @@
     ],
     "promotions": [
         {
-            "downloads": 15,
+            "downloads": 16,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "89c730ac1bbe25b6080519c9e9ceec4310ddd90ba0d2bd4736fa2ba98ceaf18c",
@@ -1137,7 +1137,7 @@
     ],
     "required-registration-fields": [
         {
-            "downloads": 11,
+            "downloads": 12,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "580f6e2e80bd6e0a3ee894f1c36f7b73e1c605a197df7e2e18e553fdb915184f",
@@ -1189,7 +1189,7 @@
     ],
     "sample-forms": [
         {
-            "downloads": 7,
+            "downloads": 9,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "c285cbef922b957661035f08e88afeb91a38b7d2cede15cd1c2304c69526502d",
@@ -1231,7 +1231,7 @@
     ],
     "sample-widgets": [
         {
-            "downloads": 7,
+            "downloads": 8,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "10f3194d77e92749f331f7134ab7760b7e3ef38813a99f55ae7523d30a75bf6d",
@@ -1283,7 +1283,7 @@
     ],
     "shipping": [
         {
-            "downloads": 7,
+            "downloads": 8,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "830e192c02213200da0dea17775c93073977083f3f7c07d0d720bb138601f164",
@@ -1375,7 +1375,7 @@
     ],
     "shop-emails": [
         {
-            "downloads": 17,
+            "downloads": 18,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "69728d6073bbc0bba1aa21a097859aa1cf108bb67fc59ad1590836c5ca21ce35",
@@ -1427,7 +1427,7 @@
     ],
     "stripe": [
         {
-            "downloads": 10,
+            "downloads": 11,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "74a2621fcb1e74d643311e3a860be1d574254d18d5e9b2bb6e0044ea2b17fa51",
@@ -1539,7 +1539,7 @@
     ],
     "tax": [
         {
-            "downloads": 15,
+            "downloads": 16,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "ae188a3f295a880aa1614bf9241d6c23d1af75903c0c53b1c1586d9e5763bcaf",
@@ -1735,7 +1735,7 @@
     ],
     "translator": [
         {
-            "downloads": 14,
+            "downloads": 17,
             "requires": "7.0.6",
             "requires_php": "8.0",
             "sha256": "5a73d093a83d93efbae906b3742acab2fbdb6e49443b6db5dc76774ee429031c",
