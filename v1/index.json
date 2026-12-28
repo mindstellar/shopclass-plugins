@@ -627,7 +627,7 @@
         "categories": [
             "payments"
         ],
-        "downloads": 284,
+        "downloads": 285,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-stripe/main/assets/icon.svg",
         "modes": [
             "classifieds",

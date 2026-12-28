@@ -1427,7 +1427,7 @@
     ],
     "stripe": [
         {
-            "downloads": 11,
+            "downloads": 12,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "74a2621fcb1e74d643311e3a860be1d574254d18d5e9b2bb6e0044ea2b17fa51",
