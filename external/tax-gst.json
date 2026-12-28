@@ -9,7 +9,7 @@
   "asset_pattern": "^tax-gst_.*\\.zip$",
   "categories": ["integrations"],
   "tags": ["billing", "shop", "tax", "gst", "india", "invoice", "checkout"],
-  "short_description": "India GST for the Tax plugin: CGST and SGST in the seller's state, IGST elsewhere, GSTIN and HSN on the invoice.",
+  "short_description": "Not needed with Tax 0.4.0 or later.",
   "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-tax-gst/main/assets/icon.svg",
   "screenshots": [
     {
