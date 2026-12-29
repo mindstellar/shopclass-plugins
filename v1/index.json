@@ -31,7 +31,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 82,
+        "downloads": 83,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-analytics/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -113,7 +113,7 @@
             "listings-moderation",
             "storage-media"
         ],
-        "downloads": 468,
+        "downloads": 470,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-digital-goods/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -411,7 +411,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 109,
+        "downloads": 110,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-promotions/main/assets/icon.svg",
         "modes": [
             "shop"
@@ -600,7 +600,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 128,
+        "downloads": 129,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-shipping/main/assets/icon.svg",
         "modes": [
             "shop"
@@ -627,7 +627,7 @@
         "categories": [
             "notifications"
         ],
-        "downloads": 109,
+        "downloads": 110,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-shop-emails/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -652,9 +652,36 @@
     {
         "author": "Navjot Tomer (Mindstellar)",
         "categories": [
+            "integrations"
+        ],
+        "downloads": 0,
+        "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-social-login/main/assets/icon.svg",
+        "modes": [
+            "shop",
+            "classifieds"
+        ],
+        "modes_declared": true,
+        "name": "Social login",
+        "requires_min": "7.1.0",
+        "short_description": "People sign in and register with Google, Apple or Facebook.",
+        "slug": "social-login",
+        "tags": [
+            "apple",
+            "facebook",
+            "google",
+            "sign-in",
+            "social-login"
+        ],
+        "tested_max": "7.2",
+        "updated_at": "2026-12-29T14:56:31Z",
+        "version": "0.1.0"
+    },
+    {
+        "author": "Navjot Tomer (Mindstellar)",
+        "categories": [
             "payments"
         ],
-        "downloads": 293,
+        "downloads": 294,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-stripe/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -684,7 +711,7 @@
         "categories": [
             "integrations"
         ],
-        "downloads": 127,
+        "downloads": 129,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-tax/main/assets/icon.svg",
         "modes": [
             "shop"

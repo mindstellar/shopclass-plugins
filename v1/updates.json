@@ -43,7 +43,7 @@
     ],
     "analytics": [
         {
-            "downloads": 12,
+            "downloads": 13,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "b4c973015dea04cf3b0cb90431c4980b12d9f982fb144da06180622f26f8f782",
@@ -279,7 +279,7 @@
     ],
     "digital-goods": [
         {
-            "downloads": 8,
+            "downloads": 10,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "de0651fa785b807b2865c78ce99b0303b8b81d67fbffbaf99cbd771c4b995ff4",
@@ -921,7 +921,7 @@
     ],
     "promotions": [
         {
-            "downloads": 21,
+            "downloads": 22,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "89c730ac1bbe25b6080519c9e9ceec4310ddd90ba0d2bd4736fa2ba98ceaf18c",
@@ -1315,7 +1315,7 @@
     ],
     "shipping": [
         {
-            "downloads": 13,
+            "downloads": 14,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "830e192c02213200da0dea17775c93073977083f3f7c07d0d720bb138601f164",
@@ -1407,7 +1407,7 @@
     ],
     "shop-emails": [
         {
-            "downloads": 24,
+            "downloads": 25,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "69728d6073bbc0bba1aa21a097859aa1cf108bb67fc59ad1590836c5ca21ce35",
@@ -1457,9 +1457,21 @@
             "version": "0.1.1"
         }
     ],
+    "social-login": [
+        {
+            "downloads": 0,
+            "requires": "7.1.0",
+            "requires_php": "8.2",
+            "sha256": "b4becbd31ff030fced171ed7403f6e45b39a3dc2aa71a4f0d6d3e628ab4088d5",
+            "size": 63453,
+            "tested": "7.2",
+            "url": "https://github.com/mindstellar/shopclass-plugin-social-login/releases/download/v0.1.0/social-login_0.1.0.zip",
+            "version": "0.1.0"
+        }
+    ],
     "stripe": [
         {
-            "downloads": 7,
+            "downloads": 8,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "77ddb381d587d81eb4dde699a09cf49301079be3f560ffee6d180031e9412c21",
@@ -1581,7 +1593,7 @@
     ],
     "tax": [
         {
-            "downloads": 8,
+            "downloads": 10,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "06380f7f74d1623414bfa7fe3b40c638c38d209dc44ef51cde3b08fd4040f82d",
