@@ -1,0 +1,24 @@
+{
+  "$schema": "../schema/external.schema.json",
+  "slug": "social-login",
+  "type": "plugin",
+  "source": {
+    "kind": "github-release",
+    "repo": "mindstellar/shopclass-plugin-social-login"
+  },
+  "asset_pattern": "^social-login_.*\\.zip$",
+  "categories": ["integrations"],
+  "tags": ["social-login", "google", "apple", "facebook", "sign-in"],
+  "short_description": "People sign in and register with Google, Apple or Facebook.",
+  "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-social-login/main/assets/icon.svg",
+  "screenshots": [
+    { "src": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-social-login/main/assets/screenshot-1.png", "caption": "The sign-in page" },
+    { "src": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-social-login/main/assets/screenshot-2.png", "caption": "Social login settings" },
+    { "src": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-social-login/main/assets/screenshot-3.png", "caption": "A help page with the steps for each provider" }
+  ],
+  "license": "GPL-3.0-or-later",
+  "support": {
+    "issues": "https://github.com/mindstellar/shopclass-plugin-social-login/issues",
+    "docs": "https://github.com/mindstellar/shopclass-plugin-social-login#readme"
+  }
+}
