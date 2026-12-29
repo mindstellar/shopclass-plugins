@@ -5,7 +5,7 @@
         "integrations"
     ],
     "description_html": "<h1>Tax GST</h1>\n<p><strong>You no longer need this plugin with Tax 0.4.0 or later.</strong> Tax now has India GST built in.</p>\n<p>To leave it:</p>\n<ol><li>Update Tax to 0.4.0 or later.</li><li>Uninstall Tax GST.</li></ol>\n<p>No setting or order is lost: this plugin has no settings of its own and stores nothing. Your Tax settings stay, and orders and invoices keep their tax lines.</p>\n<p><strong>Who still needs it:</strong> a shop in India that stays on a Tax older than 0.4.0.</p>\n<h2>If both are on</h2>\n<p>Only one of them does the GST split, whichever you update first:</p>\n<table><thead><tr><th>Tax</th><th>Tax GST</th><th>Who does it</th><th>Notice</th></tr></thead><tbody><tr><td>0.4.0 or later</td><td>0.3.0</td><td>Tax</td><td>Tax GST says it can be uninstalled</td></tr><tr><td>0.4.0 or later</td><td>older</td><td>Tax GST</td><td>Tax says Tax GST can be uninstalled</td></tr><tr><td>older</td><td>0.3.0</td><td>Tax GST</td><td>Tax GST says to update Tax</td></tr><tr><td>off or missing</td><td>0.3.0</td><td>nobody</td><td>Tax GST says to install Tax</td></tr></tbody></table>\n<h2>With an older Tax</h2>\n<p>It gives CGST and SGST for a buyer in the seller&#039;s state, IGST for another state, a GSTIN check at checkout, and GSTIN, HSN, place of supply and reverse charge on the invoice. Set the seller country to <code>IN</code> and the seller state under Plugins → Tax → Settings.</p>\n<p>Needs Shopclass 7.1.0 or later with shop mode, PHP 8.2 or later, and Tax 0.2 or later. Works on shared hosting.</p>\n<h2>For developers</h2>\n<p>Beside an older Tax it listens to <code>tax_parts</code>, <code>tax_invoice</code> and <code>tax_buyer_id</code>, and fires <code>tax_gst_reverse_charge</code> (bool, order). Tax 0.4 fires the same filters.</p>\n<p>Tests: <code>./tests/run.sh</code>, or <code>SHOPCLASS_CORE=../shopclass DRIFT_DB_PORT=33061 ./tests/run.sh</code> to add the integration test, which runs every pair of old and new Tax and Tax GST. It needs the Tax repository, with its tags, in <code>../shopclass-plugin-tax</code> or <code>SHOPCLASS_TAX</code>, and skips without it. Regenerate the template with <code>php tools/make-pot.php</code>.</p>\n<h2>Support</h2>\n<p><a href=\"https://github.com/mindstellar/shopclass-plugin-tax-gst/issues\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">https://github.com/mindstellar/shopclass-plugin-tax-gst/issues</a></p>\n<h2>License</h2>\n<p>GPL-3.0-or-later. See <a href=\"https://raw.githubusercontent.com/mindstellar/shopclass-plugin-tax-gst/v0.3.0/LICENSE\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">LICENSE</a>.</p>",
-    "downloads": 31,
+    "downloads": 36,
     "funding": null,
     "homepage": "https://github.com/mindstellar/shopclass-plugin-tax-gst",
     "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-tax-gst/main/assets/icon.svg",
@@ -45,7 +45,7 @@
     "versions": [
         {
             "changelog_html": "<p>Tax 0.4.0 has India GST built in, so this plugin is no longer needed.</p>\n<h3>Changed</h3>\n<ul><li>With Tax 0.4.0 or later it does nothing, and a notice says it can be uninstalled.</li><li>With an older Tax it works as before, and a notice says to update Tax.</li><li>Without Tax, the notice says to install Tax 0.4.0 or later.</li></ul>",
-            "downloads": 2,
+            "downloads": 7,
             "published_at": "2026-12-28T16:28:46Z",
             "requires": "7.1.0",
             "requires_php": "8.2",
