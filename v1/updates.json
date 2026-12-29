@@ -1,7 +1,7 @@
 {
     "age-warning": [
         {
-            "downloads": 4,
+            "downloads": 5,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "983dbbc79c4312aa3e025ee5ed6cf6ccf7e137dc2a933b5f2d7c76b0dd0981ce",
@@ -85,7 +85,7 @@
     ],
     "booking": [
         {
-            "downloads": 7,
+            "downloads": 8,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "51a0cf8051466a6c41e4223329ff387e4e41d88617ca1463ce04a022f395c7e0",
@@ -147,7 +147,7 @@
     ],
     "cloudflare": [
         {
-            "downloads": 5,
+            "downloads": 6,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "638cc2456a8d84cf31d2d7825a5bd0d76ad622c3ab84d1a7a10dabd1362694bc",
@@ -279,7 +279,17 @@
     ],
     "digital-goods": [
         {
-            "downloads": 18,
+            "downloads": 2,
+            "requires": "7.0.0",
+            "requires_php": "8.0",
+            "sha256": "de0651fa785b807b2865c78ce99b0303b8b81d67fbffbaf99cbd771c4b995ff4",
+            "size": 57657,
+            "tested": "7.2",
+            "url": "https://github.com/mindstellar/shopclass-plugin-digital-goods/releases/download/v2.7.0/digital-goods_2.7.0.zip",
+            "version": "2.7.0"
+        },
+        {
+            "downloads": 21,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "71fc247a918bb5648c9eb902bfc35f8aba529df0a06bc673efce9823bcfcaf5a",
@@ -391,7 +401,7 @@
     ],
     "google-analytics": [
         {
-            "downloads": 7,
+            "downloads": 8,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "12d1bf235f7bcecbbc493a6c05415a52ff2a2224f87872ea2b9669bf0365c93f",
@@ -487,7 +497,17 @@
     ],
     "listing-import": [
         {
-            "downloads": 7,
+            "downloads": 2,
+            "requires": "7.0",
+            "requires_php": "8.0",
+            "sha256": "ea8a7b1dc01e8653f461dc5bf8a2a7932ced01d5280341e177e11285eb6ef038",
+            "size": 122500,
+            "tested": "7.2",
+            "url": "https://github.com/mindstellar/shopclass-plugin-listing-import/releases/download/v0.4.0/listing-import_0.4.0.zip",
+            "version": "0.4.0"
+        },
+        {
+            "downloads": 9,
             "requires": "7.0",
             "requires_php": "8.0",
             "sha256": "d460232fd99d2a2c605b5926b968a4bb3a6da61405f65399bde453f0749714c7",
@@ -581,7 +601,7 @@
     ],
     "locationiq": [
         {
-            "downloads": 5,
+            "downloads": 6,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "0f27ecce6cc91ffd0cd4ca71e6f0ac00723664b035a88188b921b35fd4b5eb84",
@@ -643,7 +663,7 @@
     ],
     "map-search": [
         {
-            "downloads": 8,
+            "downloads": 11,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "013dd3dc852f844270076271a65f42bc2919b604f05e6bd69ab18999be5b9422",
@@ -695,7 +715,7 @@
     ],
     "nginx-cache": [
         {
-            "downloads": 8,
+            "downloads": 9,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "567be424f30008bc4e16ffca17a8b2837a961d7bf8081717717ec2d762807f5e",
@@ -807,7 +827,7 @@
     ],
     "paypal": [
         {
-            "downloads": 6,
+            "downloads": 7,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "e8b90c8fbd8a81c908820686d46da2ec6c31b0b71a72d9b0dbad580e7ec707d9",
@@ -887,9 +907,21 @@
             "version": "0.1.5"
         }
     ],
+    "product-feed": [
+        {
+            "downloads": 0,
+            "requires": "7.1.0",
+            "requires_php": "8.2",
+            "sha256": "d0b137aac31ab69cc8226c3f0f45feb54322e13f3dee3723f322a9fc71a9e397",
+            "size": 43014,
+            "tested": "7.2",
+            "url": "https://github.com/mindstellar/shopclass-plugin-product-feed/releases/download/v0.1.0/product-feed_0.1.0.zip",
+            "version": "0.1.0"
+        }
+    ],
     "promotions": [
         {
-            "downloads": 16,
+            "downloads": 18,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "89c730ac1bbe25b6080519c9e9ceec4310ddd90ba0d2bd4736fa2ba98ceaf18c",
@@ -941,7 +973,7 @@
     ],
     "qr-code": [
         {
-            "downloads": 13,
+            "downloads": 14,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "80a30401a2b72eeb7f1f07347421839f620b04c2c9ce128e84f928b5bf736f5e",
@@ -1085,7 +1117,7 @@
     ],
     "registered-users-only": [
         {
-            "downloads": 4,
+            "downloads": 5,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "cbb9d3dd3552a9f6d0edfa3f7fcd15d08ccdb47c4944ecaf6d1fbfc29ef79479",
@@ -1137,7 +1169,7 @@
     ],
     "required-registration-fields": [
         {
-            "downloads": 12,
+            "downloads": 13,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "580f6e2e80bd6e0a3ee894f1c36f7b73e1c605a197df7e2e18e553fdb915184f",
@@ -1189,7 +1221,7 @@
     ],
     "sample-forms": [
         {
-            "downloads": 9,
+            "downloads": 11,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "c285cbef922b957661035f08e88afeb91a38b7d2cede15cd1c2304c69526502d",
@@ -1231,7 +1263,7 @@
     ],
     "sample-widgets": [
         {
-            "downloads": 8,
+            "downloads": 10,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "10f3194d77e92749f331f7134ab7760b7e3ef38813a99f55ae7523d30a75bf6d",
@@ -1283,7 +1315,7 @@
     ],
     "shipping": [
         {
-            "downloads": 8,
+            "downloads": 10,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "830e192c02213200da0dea17775c93073977083f3f7c07d0d720bb138601f164",
@@ -1375,7 +1407,7 @@
     ],
     "shop-emails": [
         {
-            "downloads": 18,
+            "downloads": 21,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "69728d6073bbc0bba1aa21a097859aa1cf108bb67fc59ad1590836c5ca21ce35",
@@ -1427,7 +1459,17 @@
     ],
     "stripe": [
         {
-            "downloads": 12,
+            "downloads": 1,
+            "requires": "7.0.0",
+            "requires_php": "8.0",
+            "sha256": "77ddb381d587d81eb4dde699a09cf49301079be3f560ffee6d180031e9412c21",
+            "size": 57346,
+            "tested": "7.2",
+            "url": "https://github.com/mindstellar/shopclass-plugin-stripe/releases/download/v0.3.1/stripe_0.3.1.zip",
+            "version": "0.3.1"
+        },
+        {
+            "downloads": 13,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "74a2621fcb1e74d643311e3a860be1d574254d18d5e9b2bb6e0044ea2b17fa51",
@@ -1539,7 +1581,17 @@
     ],
     "tax": [
         {
-            "downloads": 16,
+            "downloads": 2,
+            "requires": "7.1.0",
+            "requires_php": "8.2",
+            "sha256": "06380f7f74d1623414bfa7fe3b40c638c38d209dc44ef51cde3b08fd4040f82d",
+            "size": 55586,
+            "tested": "7.2",
+            "url": "https://github.com/mindstellar/shopclass-plugin-tax/releases/download/v0.4.0/tax_0.4.0.zip",
+            "version": "0.4.0"
+        },
+        {
+            "downloads": 18,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "ae188a3f295a880aa1614bf9241d6c23d1af75903c0c53b1c1586d9e5763bcaf",
@@ -1631,6 +1683,16 @@
     ],
     "tax-gst": [
         {
+            "downloads": 2,
+            "requires": "7.1.0",
+            "requires_php": "8.2",
+            "sha256": "65ccf5774f60b9c5898fac37db1fac1dbeb021e080be02f805ecc1d37110eb0a",
+            "size": 23526,
+            "tested": "7.2",
+            "url": "https://github.com/mindstellar/shopclass-plugin-tax-gst/releases/download/v0.3.0/tax-gst_0.3.0.zip",
+            "version": "0.3.0"
+        },
+        {
             "downloads": 4,
             "requires": "7.1.0",
             "requires_php": "8.2",
@@ -1693,7 +1755,17 @@
     ],
     "timetable": [
         {
-            "downloads": 7,
+            "downloads": 2,
+            "requires": "7.0.0",
+            "requires_php": "8.0",
+            "sha256": "42f20fd9da6aaf08fa7cea7269bff20cbaeacf21029e4954b76b686c0b091e82",
+            "size": 77295,
+            "tested": "7.2",
+            "url": "https://github.com/mindstellar/shopclass-plugin-timetable/releases/download/v0.2.0/timetable_0.2.0.zip",
+            "version": "0.2.0"
+        },
+        {
+            "downloads": 8,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "5fe453deefb946dddf38ef70df7ff08e16c140727ab45d552f5cefe4f629f119",
@@ -1735,7 +1807,7 @@
     ],
     "translator": [
         {
-            "downloads": 18,
+            "downloads": 19,
             "requires": "7.0.6",
             "requires_php": "8.0",
             "sha256": "5a73d093a83d93efbae906b3742acab2fbdb6e49443b6db5dc76774ee429031c",

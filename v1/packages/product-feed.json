@@ -1,0 +1,66 @@
+{
+    "author": "Navjot Tomer (Mindstellar)",
+    "author_uri": "https://mindstellar.com",
+    "categories": [
+        "integrations"
+    ],
+    "description_html": "<h1>Product feed</h1>\n<p>Shows your products on Google Shopping, Facebook and Instagram. The plugin makes a product file for Google Merchant Center and one for the Meta catalog, and makes them again every day.</p>\n<p><img src=\"https://raw.githubusercontent.com/mindstellar/shopclass-plugin-product-feed/v0.1.0/assets/screenshot-1.png\" alt=\"The Feeds screen\" loading=\"lazy\"></p>\n<table><tbody><tr><td><img src=\"https://raw.githubusercontent.com/mindstellar/shopclass-plugin-product-feed/v0.1.0/assets/screenshot-2.png\" alt=\"Settings\" loading=\"lazy\"></td><td><img src=\"https://raw.githubusercontent.com/mindstellar/shopclass-plugin-product-feed/v0.1.0/assets/screenshot-3.png\" alt=\"Help\" loading=\"lazy\"></td></tr><tr><td>Settings</td><td>A help screen that explains every setting</td></tr></tbody></table>\n<h2>Requirements</h2>\n<ul><li>Shopclass 7.1 or later</li><li>PHP 8.2 or later</li><li>A Google Merchant Center account, a Meta Commerce Manager account, or both</li></ul>\n<p>It is made for shops, and it also runs on a classifieds site. Google wants products that people can buy on your site, so it can refuse a site where buyers contact the seller.</p>\n<h2>Install</h2>\n<ol><li>Open <strong>Plugins → Browse</strong>, or upload the zip from the GitHub release.</li><li>Install.</li><li>Activate.</li></ol>\n<p>(<code>php oc-cli.php market:install product-feed</code> also works.)</p>\n<h2>Set up</h2>\n<ol><li>Open <strong>Plugins → Product feed → Settings</strong>, turn on Google, Meta or both, and save.</li><li>Wait a few minutes, then open <strong>Plugins → Product feed → Feeds</strong>.</li><li>Look at the products that were left out, and repair what you can.</li><li>Copy the address of the feed.</li></ol>\n<p><strong>Give it to Google</strong></p>\n<ol><li>In Merchant Center, open <strong>Settings → Data sources</strong> and press <strong>Add product source</strong>.</li><li>Choose <strong>Add products from a file</strong>, then <strong>Enter a link to your file</strong>, and paste the address.</li><li>Set your delivery costs in Merchant Center. The feed does not hold them.</li></ol>\n<p><strong>Give it to Meta</strong></p>\n<ol><li>In Commerce Manager, open your catalog and add items with a data feed.</li><li>Choose to use a web address, paste the address and pick a daily schedule.</li></ol>\n<h2>Settings</h2>\n<table><thead><tr><th>Setting</th><th>What it does</th></tr></thead><tbody><tr><td>Make the feed</td><td>Turns each feed on or off.</td></tr><tr><td>Language, Currency</td><td>One of each per feed. Prices are not converted.</td></tr><tr><td>Products from</td><td>All categories, or for each category: off, both feeds, Google only or Meta only.</td></tr><tr><td>Barcode field, Brand field</td><td>The custom fields that hold them.</td></tr><tr><td>Brand for the rest</td><td>The brand of products that have none in the brand field.</td></tr><tr><td>Condition, Condition field</td><td>One condition for all products, or read from a custom field.</td></tr></tbody></table>\n<h2>What is in the feed</h2>\n<table><thead><tr><th>Shopclass</th><th>Feed</th></tr></thead><tbody><tr><td>Title, description, link, photos</td><td>The same, in the feed&#039;s language</td></tr><tr><td>Price and old price</td><td><code>price</code>, and <code>sale_price</code> when the old price is higher</td></tr><tr><td>Stock</td><td>In stock or out of stock. Stock that is not counted is in stock</td></tr><tr><td>Options</td><td>One line each, in one <code>item_group_id</code>. Color, size, material and pattern also get their own field</td></tr><tr><td>Barcode, brand, condition</td><td><code>gtin</code>, <code>brand</code>, <code>condition</code></td></tr></tbody></table>\n<p>A product with no brand and no barcode says <code>identifier_exists: no</code>.</p>\n<h2>What is left out</h2>\n<ul><li>Blocked, waiting, spam and expired products, and ones in a category that is off</li><li>Products with no price, no photo, or no title in the feed&#039;s language</li><li>Products priced in another currency</li><li>For Meta, products with no JPEG or PNG photo</li></ul>\n<p>The Feeds screen counts the products left out for a missing price, photo or title, or another currency.</p>\n<h2>Good to know</h2>\n<ul><li><strong>Photos:</strong> Meta wants at least 500 x 500 pixels. Google does too from 31 January 2027. Set the normal photo size to 800x800 or more under <strong>Media → Settings</strong>.</li><li><strong>Tax:</strong> the feed has the prices you typed. Google wants prices without tax for the US and Canada, and with tax for other countries.</li><li><strong>Barcodes:</strong> a product with options sends no barcode, because one number cannot stand for several options.</li><li><strong>The address</strong> holds a random code. If it leaks, press <strong>Change the address</strong>.</li><li><strong>Once a day:</strong> a product you block or delete leaves the file at the next run. Press <strong>Make the feed now</strong> to do it at once.</li><li><strong>Background jobs:</strong> the files are made by the site&#039;s background jobs. Make sure cron runs.</li><li><strong>Hidden fields:</strong> a custom field that is hidden from visitors never goes in the feed.</li><li>Turning a feed off, or deactivating the plugin, removes its file.</li></ul>\n<h2>For developers</h2>\n<p>Check a finished feed against the published field rules of Google or Meta. <code>--open</code> also opens every product page and photo:</p>\n<pre><code>php tools/check-feed.php google &quot;https://example.com/oc-content/uploads/product-feed/google-&lt;code&gt;.xml&quot; --open</code></pre>\n<p>Run the tests. The second one needs a Shopclass checkout and a MySQL test server:</p>\n<pre><code>tests/run.sh\nSHOPCLASS_CORE=/path/to/shopclass php tests/integration/flow.php</code></pre>\n<h2>License</h2>\n<p>GPL-3.0-or-later. See <a href=\"https://raw.githubusercontent.com/mindstellar/shopclass-plugin-product-feed/v0.1.0/LICENSE\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">LICENSE</a>.</p>",
+    "downloads": 0,
+    "funding": null,
+    "homepage": "https://github.com/mindstellar/shopclass-plugin-product-feed",
+    "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-product-feed/main/assets/icon.svg",
+    "latest_version": "0.1.0",
+    "license": "GPL-3.0-or-later",
+    "modes": [
+        "shop",
+        "classifieds"
+    ],
+    "modes_declared": true,
+    "name": "Product feed",
+    "requires_min": "7.1.0",
+    "screenshots": [
+        {
+            "caption": "The feeds, their addresses and what was left out",
+            "src": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-product-feed/main/assets/screenshot-1.png"
+        },
+        {
+            "caption": "Product feed settings",
+            "src": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-product-feed/main/assets/screenshot-2.png"
+        },
+        {
+            "caption": "A help screen that explains every setting",
+            "src": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-product-feed/main/assets/screenshot-3.png"
+        }
+    ],
+    "short_description": "A daily product file for Google Merchant Center and one for the Meta catalog (Facebook and Instagram).",
+    "slug": "product-feed",
+    "source": "external",
+    "support": {
+        "docs": "https://github.com/mindstellar/shopclass-plugin-product-feed#readme",
+        "issues": "https://github.com/mindstellar/shopclass-plugin-product-feed/issues"
+    },
+    "tags": [
+        "ads",
+        "facebook-catalog",
+        "google-merchant",
+        "product-feed",
+        "shop"
+    ],
+    "tested_max": "7.2",
+    "type": "plugin",
+    "updated_at": "2026-12-29T06:19:31Z",
+    "versions": [
+        {
+            "changelog_html": "<h3>New</h3>\n<ul><li>A feed for Google Merchant Center and one for the Meta catalog, made again every day.</li><li>Language, currency and categories for each feed.</li><li>Every option of a product is its own line, with its price, stock and photo.</li><li>Brand, barcode and condition from custom fields.</li><li>A Feeds screen with the address, the last run and why products were left out.</li><li>A Help screen that explains every setting and how to give the feed to Google and Meta.</li></ul>",
+            "downloads": 0,
+            "published_at": "2026-12-29T06:19:31Z",
+            "requires": "7.1.0",
+            "requires_php": "8.2",
+            "sha256": "d0b137aac31ab69cc8226c3f0f45feb54322e13f3dee3723f322a9fc71a9e397",
+            "size": 43014,
+            "tested": "7.2",
+            "url": "https://github.com/mindstellar/shopclass-plugin-product-feed/releases/download/v0.1.0/product-feed_0.1.0.zip",
+            "version": "0.1.0"
+        }
+    ]
+}
