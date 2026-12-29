@@ -1,0 +1,24 @@
+{
+  "$schema": "../schema/external.schema.json",
+  "slug": "product-feed",
+  "type": "plugin",
+  "source": {
+    "kind": "github-release",
+    "repo": "mindstellar/shopclass-plugin-product-feed"
+  },
+  "asset_pattern": "^product-feed_.*\\.zip$",
+  "categories": ["integrations"],
+  "tags": ["shop", "google-merchant", "facebook-catalog", "product-feed", "ads"],
+  "short_description": "A daily product file for Google Merchant Center and one for the Meta catalog (Facebook and Instagram).",
+  "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-product-feed/main/assets/icon.svg",
+  "screenshots": [
+    { "src": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-product-feed/main/assets/screenshot-1.png", "caption": "The feeds, their addresses and what was left out" },
+    { "src": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-product-feed/main/assets/screenshot-2.png", "caption": "Product feed settings" },
+    { "src": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-product-feed/main/assets/screenshot-3.png", "caption": "A help screen that explains every setting" }
+  ],
+  "license": "GPL-3.0-or-later",
+  "support": {
+    "issues": "https://github.com/mindstellar/shopclass-plugin-product-feed/issues",
+    "docs": "https://github.com/mindstellar/shopclass-plugin-product-feed#readme"
+  }
+}
