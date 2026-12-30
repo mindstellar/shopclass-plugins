@@ -1,7 +1,7 @@
 {
     "age-warning": [
         {
-            "downloads": 8,
+            "downloads": 9,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "983dbbc79c4312aa3e025ee5ed6cf6ccf7e137dc2a933b5f2d7c76b0dd0981ce",
@@ -85,7 +85,17 @@
     ],
     "booking": [
         {
-            "downloads": 11,
+            "downloads": 0,
+            "requires": "7.0.0",
+            "requires_php": "8.0",
+            "sha256": "4e6dd181b6d620534d8b8d74f22833868e54bf6a0dd1a59094a625314a0e97b7",
+            "size": 93096,
+            "tested": "7.2",
+            "url": "https://github.com/mindstellar/shopclass-plugin-booking/releases/download/v0.2.5/booking_0.2.5.zip",
+            "version": "0.2.5"
+        },
+        {
+            "downloads": 12,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "51a0cf8051466a6c41e4223329ff387e4e41d88617ca1463ce04a022f395c7e0",
@@ -147,7 +157,7 @@
     ],
     "cloudflare": [
         {
-            "downloads": 9,
+            "downloads": 11,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "638cc2456a8d84cf31d2d7825a5bd0d76ad622c3ab84d1a7a10dabd1362694bc",
@@ -279,7 +289,7 @@
     ],
     "digital-goods": [
         {
-            "downloads": 10,
+            "downloads": 11,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "de0651fa785b807b2865c78ce99b0303b8b81d67fbffbaf99cbd771c4b995ff4",
@@ -401,7 +411,7 @@
     ],
     "google-analytics": [
         {
-            "downloads": 11,
+            "downloads": 12,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "12d1bf235f7bcecbbc493a6c05415a52ff2a2224f87872ea2b9669bf0365c93f",
@@ -443,7 +453,7 @@
     ],
     "google-geocoder": [
         {
-            "downloads": 12,
+            "downloads": 13,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "17952c71412dce4c480eb809c2681f6597f939f52b42b0aef69562484e22e236",
@@ -497,7 +507,7 @@
     ],
     "listing-import": [
         {
-            "downloads": 7,
+            "downloads": 9,
             "requires": "7.0",
             "requires_php": "8.0",
             "sha256": "ea8a7b1dc01e8653f461dc5bf8a2a7932ced01d5280341e177e11285eb6ef038",
@@ -601,7 +611,7 @@
     ],
     "locationiq": [
         {
-            "downloads": 9,
+            "downloads": 12,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "0f27ecce6cc91ffd0cd4ca71e6f0ac00723664b035a88188b921b35fd4b5eb84",
@@ -663,7 +673,17 @@
     ],
     "map-search": [
         {
-            "downloads": 14,
+            "downloads": 0,
+            "requires": "7.1.0",
+            "requires_php": "8.2",
+            "sha256": "edaf6aeba405457c90b086dc7ee0d85243e2aa83545b69c12c2605ddddfd0b33",
+            "size": 330097,
+            "tested": "7.2",
+            "url": "https://github.com/mindstellar/shopclass-plugin-map-search/releases/download/v0.1.5/map-search_0.1.5.zip",
+            "version": "0.1.5"
+        },
+        {
+            "downloads": 16,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "013dd3dc852f844270076271a65f42bc2919b604f05e6bd69ab18999be5b9422",
@@ -715,7 +735,7 @@
     ],
     "nginx-cache": [
         {
-            "downloads": 12,
+            "downloads": 14,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "567be424f30008bc4e16ffca17a8b2837a961d7bf8081717717ec2d762807f5e",
@@ -827,7 +847,7 @@
     ],
     "paypal": [
         {
-            "downloads": 10,
+            "downloads": 11,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "e8b90c8fbd8a81c908820686d46da2ec6c31b0b71a72d9b0dbad580e7ec707d9",
@@ -973,7 +993,7 @@
     ],
     "qr-code": [
         {
-            "downloads": 17,
+            "downloads": 19,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "80a30401a2b72eeb7f1f07347421839f620b04c2c9ce128e84f928b5bf736f5e",
@@ -1117,7 +1137,7 @@
     ],
     "registered-users-only": [
         {
-            "downloads": 8,
+            "downloads": 11,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "cbb9d3dd3552a9f6d0edfa3f7fcd15d08ccdb47c4944ecaf6d1fbfc29ef79479",
@@ -1169,7 +1189,7 @@
     ],
     "required-registration-fields": [
         {
-            "downloads": 16,
+            "downloads": 19,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "580f6e2e80bd6e0a3ee894f1c36f7b73e1c605a197df7e2e18e553fdb915184f",
@@ -1221,7 +1241,7 @@
     ],
     "sample-forms": [
         {
-            "downloads": 14,
+            "downloads": 15,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "c285cbef922b957661035f08e88afeb91a38b7d2cede15cd1c2304c69526502d",
@@ -1263,7 +1283,7 @@
     ],
     "sample-widgets": [
         {
-            "downloads": 13,
+            "downloads": 15,
             "requires": "6.1.0",
             "requires_php": "8.0",
             "sha256": "10f3194d77e92749f331f7134ab7760b7e3ef38813a99f55ae7523d30a75bf6d",
@@ -1459,7 +1479,7 @@
     ],
     "social-login": [
         {
-            "downloads": 0,
+            "downloads": 5,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "b4becbd31ff030fced171ed7403f6e45b39a3dc2aa71a4f0d6d3e628ab4088d5",
@@ -1471,7 +1491,7 @@
     ],
     "stripe": [
         {
-            "downloads": 8,
+            "downloads": 9,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "77ddb381d587d81eb4dde699a09cf49301079be3f560ffee6d180031e9412c21",
@@ -1767,7 +1787,7 @@
     ],
     "timetable": [
         {
-            "downloads": 7,
+            "downloads": 10,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "42f20fd9da6aaf08fa7cea7269bff20cbaeacf21029e4954b76b686c0b091e82",
@@ -1819,7 +1839,7 @@
     ],
     "translator": [
         {
-            "downloads": 22,
+            "downloads": 24,
             "requires": "7.0.6",
             "requires_php": "8.0",
             "sha256": "5a73d093a83d93efbae906b3742acab2fbdb6e49443b6db5dc76774ee429031c",
