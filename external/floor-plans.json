@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/external.schema.json",
+  "slug": "floor-plans",
+  "type": "plugin",
+  "source": {
+    "kind": "github-release",
+    "repo": "mindstellar/shopclass-plugin-floor-plans"
+  },
+  "asset_pattern": "^floor-plans_.*\\.zip$",
+  "categories": ["content-widgets"],
+  "tags": ["floor-plan", "rooms", "photos", "real-estate"],
+  "short_description": "Show floor plans on a listing and link each room to its photo.",
+  "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-floor-plans/main/assets/icon.svg",
+  "license": "GPL-3.0-or-later",
+  "support": {
+    "issues": "https://github.com/mindstellar/shopclass-plugin-floor-plans/issues",
+    "docs": "https://github.com/mindstellar/shopclass-plugin-floor-plans#readme"
+  }
+}

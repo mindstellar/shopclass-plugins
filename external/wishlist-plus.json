@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/external.schema.json",
+  "slug": "wishlist-plus",
+  "type": "plugin",
+  "source": {
+    "kind": "github-release",
+    "repo": "mindstellar/shopclass-plugin-wishlist-plus"
+  },
+  "asset_pattern": "^wishlist-plus_.*\\.zip$",
+  "categories": ["content-widgets"],
+  "tags": ["wishlist", "collections", "notes"],
+  "short_description": "Private notes and collections for saved listings.",
+  "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-wishlist-plus/main/assets/icon.svg",
+  "license": "GPL-3.0-or-later",
+  "support": {
+    "issues": "https://github.com/mindstellar/shopclass-plugin-wishlist-plus/issues",
+    "docs": "https://github.com/mindstellar/shopclass-plugin-wishlist-plus#readme"
+  }
+}

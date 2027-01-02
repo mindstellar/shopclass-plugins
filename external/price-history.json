@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/external.schema.json",
+  "slug": "price-history",
+  "type": "plugin",
+  "source": {
+    "kind": "github-release",
+    "repo": "mindstellar/shopclass-plugin-price-history"
+  },
+  "asset_pattern": "^price-history_.*\\.zip$",
+  "categories": ["content-widgets"],
+  "tags": ["price", "history", "price-drop"],
+  "short_description": "Show the price changes of a listing, newest first.",
+  "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-price-history/main/assets/icon.svg",
+  "license": "GPL-3.0-or-later",
+  "support": {
+    "issues": "https://github.com/mindstellar/shopclass-plugin-price-history/issues",
+    "docs": "https://github.com/mindstellar/shopclass-plugin-price-history#readme"
+  }
+}
