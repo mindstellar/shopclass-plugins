@@ -77,9 +77,9 @@
             "ical",
             "rentals"
         ],
-        "tested_max": "7.2",
-        "updated_at": "2026-12-30T05:17:57Z",
-        "version": "0.2.5"
+        "tested_max": "7.2.1",
+        "updated_at": "2027-01-02T04:46:24Z",
+        "version": "0.2.6"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
@@ -133,6 +133,32 @@
         "tested_max": "7.2",
         "updated_at": "2026-12-28T17:36:27Z",
         "version": "2.7.0"
+    },
+    {
+        "author": "Mindstellar",
+        "categories": [
+            "content-widgets"
+        ],
+        "downloads": 0,
+        "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-floor-plans/main/assets/icon.svg",
+        "modes": [
+            "classifieds",
+            "shop"
+        ],
+        "modes_declared": true,
+        "name": "Interactive Floor Plans",
+        "requires_min": "7.2.0.rc3",
+        "short_description": "Show floor plans on a listing and link each room to its photo.",
+        "slug": "floor-plans",
+        "tags": [
+            "floor-plan",
+            "photos",
+            "real-estate",
+            "rooms"
+        ],
+        "tested_max": "7.2.1",
+        "updated_at": "2027-01-02T04:46:17Z",
+        "version": "0.1.1"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
@@ -304,7 +330,7 @@
         "categories": [
             "search"
         ],
-        "downloads": 69,
+        "downloads": 71,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-map-search/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -322,9 +348,9 @@
             "openstreetmap",
             "search"
         ],
-        "tested_max": "7.2",
-        "updated_at": "2026-12-30T05:18:08Z",
-        "version": "0.1.5"
+        "tested_max": "7.2.1",
+        "updated_at": "2027-01-02T04:46:20Z",
+        "version": "0.2.0"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
@@ -378,6 +404,31 @@
         "tested_max": "7.2",
         "updated_at": "2026-12-17T11:01:29Z",
         "version": "0.2.1"
+    },
+    {
+        "author": "Navjot Tomer (Mindstellar)",
+        "categories": [
+            "content-widgets"
+        ],
+        "downloads": 0,
+        "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-price-history/main/assets/icon.svg",
+        "modes": [
+            "classifieds",
+            "shop"
+        ],
+        "modes_declared": true,
+        "name": "Price History",
+        "requires_min": "7.2.0.rc3",
+        "short_description": "Show the price changes of a listing, newest first.",
+        "slug": "price-history",
+        "tags": [
+            "history",
+            "price",
+            "price-drop"
+        ],
+        "tested_max": "7.2.1",
+        "updated_at": "2027-01-02T04:46:37Z",
+        "version": "0.1.3"
     },
     {
         "author": "Navjot Tomer (Mindstellar)",
@@ -815,5 +866,30 @@
         "tested_max": "7.2",
         "updated_at": "2026-12-17T11:04:04Z",
         "version": "0.1.5"
+    },
+    {
+        "author": "Navjot Tomer (Mindstellar)",
+        "categories": [
+            "content-widgets"
+        ],
+        "downloads": 0,
+        "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-wishlist-plus/main/assets/icon.svg",
+        "modes": [
+            "classifieds",
+            "shop"
+        ],
+        "modes_declared": true,
+        "name": "Wishlist Plus",
+        "requires_min": "7.2.0.rc3",
+        "short_description": "Private notes and collections for saved listings.",
+        "slug": "wishlist-plus",
+        "tags": [
+            "collections",
+            "notes",
+            "wishlist"
+        ],
+        "tested_max": "7.2.1",
+        "updated_at": "2027-01-02T04:46:23Z",
+        "version": "0.1.1"
     }
 ]

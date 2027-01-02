@@ -1,0 +1,51 @@
+{
+    "author": "Navjot Tomer (Mindstellar)",
+    "author_uri": "https://mindstellar.com",
+    "categories": [
+        "content-widgets"
+    ],
+    "description_html": "<h1>Wishlist Plus</h1>\n<p>Add private notes and collections to saved listings in Shopclass 7.2 classifieds and shop mode. Requires PHP 8.2 or later.</p>\n<p>Copy this folder to <code>oc-content/plugins/wishlist-plus/</code> and install it under <strong>Plugins</strong>. Save a listing to make <strong>Wishlist notes</strong> appear in your account. Clear both fields and save to delete a note.</p>\n<h2>Themes</h2>\n<p>The theme needs a way to save listings to the ShopClass wishlist. Without a save control, new users cannot add notes. If it omits the account menu, link to <code>osc_route_url(&#039;wishlist-plus&#039;)</code>.</p>\n<ul><li><code>wishlist_plus_notes()</code> returns the signed-in user&#039;s notes by listing ID. If you already have the current user’s saved IDs from <code>WishlistService::all()</code>, pass them to <code>wishlist_plus_notes($ids)</code> to avoid a second lookup. Each entry has plain text fields <code>collection</code> and <code>text</code>. Escape both when rendering.</li><li><code>wishlist_plus_note($id, $collection, $text)</code> returns true on success. The listing must be saved and live. Limits are 60 and 1,200 characters. Check the CSRF token before calling it from a POST handler.</li><li>After checking CSRF, call <code>wishlist_plus_save_fields($id, $_POST)</code> to require both fields. Only two explicit empty strings clear a note.</li><li>Call <code>wishlist_plus_sync()</code> after updating the current user’s wishlist directly through <code>WishlistService</code> on stock 7.2.</li></ul>\n<p>Themes with their own editor can hide the menu and disable the built-in editor.</p>\n<pre><code>osc_add_filter(&#039;wishlist_plus_account&#039;, static fn () =&gt; false);</code></pre>\n<h2>Privacy</h2>\n<p>Notes are included in account exports. Deleting the user or listing deletes its notes. Temporarily hidden listings keep theirs. Uninstalling deletes all notes.</p>\n<p>The <code>wishlist_changed</code> hook removes notes in the wishlist transaction. On stock 7.2, successful wishlist API writes trigger cleanup. The hourly task reads ShopClass 7.2’s wishlist JSON in <code>t_key_value</code> directly to check up to 5,000 accounts in one query. Only accounts with potentially stale notes need a locked check, up to 50 per run. For direct PHP changes without the hook, an unsaved note stays hidden but can reappear if the listing is saved again before cleanup.</p>\n<h2>Test</h2>\n<p>Use a test install with the plugin active, two active users and two live listings. The test rolls back its changes. Set <code>WISHLIST_CHANGED=1</code> to check immediate removal on core versions with the hook.</p>\n<pre><code>SHOPCLASS_CORE=/path/to/shopclass php tests/flow.php</code></pre>",
+    "downloads": 0,
+    "funding": null,
+    "homepage": null,
+    "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-wishlist-plus/main/assets/icon.svg",
+    "latest_version": "0.1.1",
+    "license": "GPL-3.0-or-later",
+    "modes": [
+        "classifieds",
+        "shop"
+    ],
+    "modes_declared": true,
+    "name": "Wishlist Plus",
+    "requires_min": "7.2.0.rc3",
+    "screenshots": [],
+    "short_description": "Private notes and collections for saved listings.",
+    "slug": "wishlist-plus",
+    "source": "external",
+    "support": {
+        "docs": "https://github.com/mindstellar/shopclass-plugin-wishlist-plus#readme",
+        "issues": "https://github.com/mindstellar/shopclass-plugin-wishlist-plus/issues"
+    },
+    "tags": [
+        "collections",
+        "notes",
+        "wishlist"
+    ],
+    "tested_max": "7.2.1",
+    "type": "plugin",
+    "updated_at": "2027-01-02T04:46:23Z",
+    "versions": [
+        {
+            "changelog_html": "<p>The first public release.</p>\n<h3>New</h3>\n<ul><li>Private notes and collections for saved listings.</li><li>Notes are part of the account export, and go away with the account or the listing.</li></ul>",
+            "downloads": 0,
+            "published_at": "2027-01-02T04:46:23Z",
+            "requires": "7.2.0.rc3",
+            "requires_php": "8.2",
+            "sha256": "4005ffdc95b1223173af5eb97db36992123c38de4c0abae2403264f31d3f4ce2",
+            "size": 10083,
+            "tested": "7.2.1",
+            "url": "https://github.com/mindstellar/shopclass-plugin-wishlist-plus/releases/download/v0.1.1/wishlist-plus_0.1.1.zip",
+            "version": "0.1.1"
+        }
+    ]
+}

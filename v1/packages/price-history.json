@@ -1,0 +1,51 @@
+{
+    "author": "Navjot Tomer (Mindstellar)",
+    "author_uri": "https://mindstellar.com",
+    "categories": [
+        "content-widgets"
+    ],
+    "description_html": "<h1>Price History</h1>\n<p>Show a listing’s public base prices, newest first. Works in classifieds and shop mode on Shopclass 7.2 with PHP 8.2 or newer.</p>\n<p>Copy the plugin to <code>oc-content/plugins/price-history/</code>. Install and enable it under <strong>Plugins</strong>.</p>\n<p>Posting, editing, activating, enabling or clearing a spam flag on a live listing records its price when the amount or currency changes. Existing listings start with their first observed price. Hidden, missing, free and variant-only prices are skipped.</p>\n<p>Under <strong>Plugins → Price History</strong>, set the number of prices per listing (2–100, default 24) and days to keep them (1–3650, default 365). The last price before that period counts towards the limit. For example, if a two-year-old price drops today, both prices stay visible. Reads apply both limits immediately. Each hourly cleanup checks up to 2,000 listings and deletes excess entries in batches of 500.</p>\n<p>Deleting a listing removes its history. Deactivating the plugin keeps the data. Uninstalling removes the table and settings.</p>\n<h2>Themes</h2>\n<p>In Classifieds, <code>price_history_drops($ids)</code> returns current price reductions in micros keyed by listing ID. Pass all IDs on a page together. The latest price must be lower than every earlier retained price in that currency. Hidden prices and currency switches are skipped. Use <code>price_history_reduction($history)</code> on the history returned by <code>price_history_for()</code> for the same amount on the listing page.</p>\n<p>The <code>item_detail</code> hook shows a collapsible list after two prices. Themes that omit this hook must render the history themselves. For custom output, disable the automatic list and read the history in your theme.</p>\n<pre><code>osc_add_filter(&#039;price_history_auto_display&#039;, static fn () =&gt; false);\n$history = price_history_for((int) osc_item_id());</code></pre>\n<p>Each row has <code>price</code> in integer micros, <code>currency</code> as a three-letter code and <code>date</code> as <code>Y-m-d</code>. The helper returns an empty array when the base price is hidden.</p>\n<h2>Test</h2>\n<p>In a bootstrapped Shopclass CLI test install with the plugin enabled, a currency and public prices, run the following in each mode.</p>\n<pre><code>osc_db_begin();\ntry {\n    require PLUGINS_PATH . &#039;price-history/tests/integration.php&#039;;\n} finally {\n    osc_db_rollback();\n}</code></pre>\n<p>Run <code>tests/first-prices.php</code> from the ShopClass root with PHP CLI and proc_open available. Two transactions write first prices for separate listings and roll back.</p>",
+    "downloads": 0,
+    "funding": null,
+    "homepage": null,
+    "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-price-history/main/assets/icon.svg",
+    "latest_version": "0.1.3",
+    "license": "GPL-3.0-or-later",
+    "modes": [
+        "classifieds",
+        "shop"
+    ],
+    "modes_declared": true,
+    "name": "Price History",
+    "requires_min": "7.2.0.rc3",
+    "screenshots": [],
+    "short_description": "Show the price changes of a listing, newest first.",
+    "slug": "price-history",
+    "source": "external",
+    "support": {
+        "docs": "https://github.com/mindstellar/shopclass-plugin-price-history#readme",
+        "issues": "https://github.com/mindstellar/shopclass-plugin-price-history/issues"
+    },
+    "tags": [
+        "history",
+        "price",
+        "price-drop"
+    ],
+    "tested_max": "7.2.1",
+    "type": "plugin",
+    "updated_at": "2027-01-02T04:46:37Z",
+    "versions": [
+        {
+            "changelog_html": "<p>The first public release.</p>\n<h3>New</h3>\n<ul><li>A list of the price changes on the listing page.</li><li>Price drops for themes, in the same currency only.</li></ul>",
+            "downloads": 0,
+            "published_at": "2027-01-02T04:46:37Z",
+            "requires": "7.2.0.rc3",
+            "requires_php": "8.2",
+            "sha256": "7bceb14256e04b2f4d3b18593db65f0ca2136ef1211e374d45e015864890da0d",
+            "size": 9355,
+            "tested": "7.2.1",
+            "url": "https://github.com/mindstellar/shopclass-plugin-price-history/releases/download/v0.1.3/price-history_0.1.3.zip",
+            "version": "0.1.3"
+        }
+    ]
+}
