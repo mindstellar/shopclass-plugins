@@ -85,7 +85,7 @@
     ],
     "booking": [
         {
-            "downloads": 0,
+            "downloads": 3,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "c0ff8985ce8236b441c98d0751b25e6213ae1116a25f8ad67e9978488c30f8c2",
@@ -421,7 +421,7 @@
     ],
     "floor-plans": [
         {
-            "downloads": 0,
+            "downloads": 3,
             "requires": "7.2.0.rc3",
             "requires_php": "8.2",
             "sha256": "9b4ce1e54a13eaa3f706255d076d543ca65f3c638a83a0dcab88d460eb10092f",
@@ -695,7 +695,7 @@
     ],
     "map-search": [
         {
-            "downloads": 0,
+            "downloads": 3,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "a53ee4e0745e1f5b6f898bcc35095547cd52bfdc21d705a1e8de414570a55d21",
@@ -961,7 +961,7 @@
     ],
     "price-history": [
         {
-            "downloads": 0,
+            "downloads": 3,
             "requires": "7.2.0.rc3",
             "requires_php": "8.2",
             "sha256": "7bceb14256e04b2f4d3b18593db65f0ca2136ef1211e374d45e015864890da0d",
@@ -1945,7 +1945,7 @@
     ],
     "wishlist-plus": [
         {
-            "downloads": 0,
+            "downloads": 3,
             "requires": "7.2.0.rc3",
             "requires_php": "8.2",
             "sha256": "4005ffdc95b1223173af5eb97db36992123c38de4c0abae2403264f31d3f4ce2",

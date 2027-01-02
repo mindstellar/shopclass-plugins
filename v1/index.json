@@ -58,7 +58,7 @@
         "categories": [
             "content-widgets"
         ],
-        "downloads": 149,
+        "downloads": 152,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-booking/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -139,7 +139,7 @@
         "categories": [
             "content-widgets"
         ],
-        "downloads": 0,
+        "downloads": 3,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-floor-plans/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -330,7 +330,7 @@
         "categories": [
             "search"
         ],
-        "downloads": 71,
+        "downloads": 74,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-map-search/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -410,7 +410,7 @@
         "categories": [
             "content-widgets"
         ],
-        "downloads": 0,
+        "downloads": 3,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-price-history/main/assets/icon.svg",
         "modes": [
             "classifieds",
@@ -872,7 +872,7 @@
         "categories": [
             "content-widgets"
         ],
-        "downloads": 0,
+        "downloads": 3,
         "icon": "https://raw.githubusercontent.com/mindstellar/shopclass-plugin-wishlist-plus/main/assets/icon.svg",
         "modes": [
             "classifieds",

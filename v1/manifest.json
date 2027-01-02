@@ -1,8 +1,8 @@
 {
-    "core_version": "7.2.0",
-    "generated_at": "2026-12-30T05:18:08Z",
-    "package_count": 30,
-    "resolved_version_count": 184,
+    "core_version": "7.2.1",
+    "generated_at": "2027-01-02T04:46:37Z",
+    "package_count": 33,
+    "resolved_version_count": 189,
     "schema_version": "1",
     "type": "plugin"
 }
